@@ -4,6 +4,56 @@
 <head>
   <meta charset="utf-8">
 
+  <script>
+    // Static mirror: route staticmt.net bundle requests to the local mirror copy.
+    (function () {
+      var base = location.pathname.replace(/[^/]*$/, '');
+      var localRoot = base + 'staticmt/';
+      function rewrite(input) {
+        if (typeof input !== 'string') return input;
+        var m = input.match(/^https?:\/\/staticmt\.net(\/.*)?$/i);
+        if (!m) return input;
+        var rest = (m[1] || '/').replace(/^\/+/, '');
+        return localRoot + rest;
+      }
+      var xhrOpen = XMLHttpRequest.prototype.open;
+      XMLHttpRequest.prototype.open = function (method, url) {
+        arguments[1] = rewrite(url);
+        return xhrOpen.apply(this, arguments);
+      };
+      if (window.fetch) {
+        var nativeFetch = window.fetch;
+        window.fetch = function (input, init) {
+          if (typeof input === 'string') {
+            input = rewrite(input);
+          } else if (input && input.url) {
+            var next = rewrite(input.url);
+            if (next !== input.url) input = new Request(next, input);
+          }
+          return nativeFetch.call(this, input, init);
+        };
+      }
+      function patchProp(proto, prop) {
+        var d = Object.getOwnPropertyDescriptor(proto, prop);
+        if (!d || !d.set) return;
+        Object.defineProperty(proto, prop, {
+          configurable: true,
+          enumerable: d.enumerable,
+          get: d.get,
+          set: function (v) { d.set.call(this, rewrite(v)); }
+        });
+      }
+      patchProp(HTMLScriptElement.prototype, 'src');
+      patchProp(HTMLImageElement.prototype, 'src');
+      patchProp(HTMLMediaElement.prototype, 'src');
+      patchProp(HTMLSourceElement.prototype, 'src');
+      var nativeSetAttr = Element.prototype.setAttribute;
+      Element.prototype.setAttribute = function (name, value) {
+        if (name && String(name).toLowerCase() === 'src') value = rewrite(value);
+        return nativeSetAttr.call(this, name, value);
+      };
+    })();
+  </script>
   <!-- Service Worker disabled for static mirror -->
 
   <title>SUNWIN | Chơi Game Bài Đổi Thưởng Online Bản Web</title>
