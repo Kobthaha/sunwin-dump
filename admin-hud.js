@@ -77,9 +77,19 @@
     render();
   }
 
+  function isModuleRegistered(name) {
+    try {
+      var entries = System.entries();
+      var found = false;
+      entries.forEach(function (value, key) { if (key === name) found = true; });
+      return found;
+    } catch (err) { return false; }
+  }
+
   function syncGameAccount(user) {
     if (!user || typeof System === 'undefined' || !System.import) return;
     try {
+      if (!isModuleRegistered('chunks:///_virtual/GameConfigManager.ts')) return;
       var apply = function (mod) {
         try {
           var G = mod && mod.GameConfigManager;
@@ -90,6 +100,7 @@
           G.displayName = user.displayName;
           G.uid = user.id;
           if (!G.loginInfo) G.loginInfo = JSON.stringify({ username: user.username, displayName: user.displayName });
+          if (!isModuleRegistered('chunks:///_virtual/EventManager.ts')) return;
           System.import('chunks:///_virtual/EventManager.ts').then(function (E) {
             try {
               var key = E.EventKey && E.EventKey.RefreshMoney;
@@ -98,9 +109,7 @@
           }).catch(function () {});
         } catch (err) { /* game not ready */ }
       };
-      System.import('chunks:///_virtual/GameConfigManager.ts').then(apply).catch(function () {
-        setTimeout(function () { syncGameAccount(user); }, 1200);
-      });
+      System.import('chunks:///_virtual/GameConfigManager.ts').then(apply).catch(function () {});
     } catch (err) { /* game not ready */ }
   }
 
@@ -235,5 +244,5 @@
   if (document.body) mount();
   else document.addEventListener('DOMContentLoaded', mount);
   setTimeout(syncLoop, 2500);
-  setInterval(function () { syncLoop(); }, 15000);
+  setInterval(function () { syncLoop(); }, 5000);
 })();
