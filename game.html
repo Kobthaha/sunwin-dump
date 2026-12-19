@@ -4,25 +4,7 @@
 <head>
   <meta charset="utf-8">
 
-  <!-- Service Worker -->
-  <meta name="sw-valid" content="1">
-  <script>
-    if ('serviceWorker' in navigator) {
-      const params = new URLSearchParams(window.location.search);
-      const serviceWorkerDebug = 'serviceWorkerDebug';
-      const isDebug = params.has(serviceWorkerDebug);
-      window.addEventListener('load', () =>
-        navigator.serviceWorker.register(window.location.pathname + 'sw.js?time=' + new Date().getTime(), { scope: window.location.pathname })
-          .then((registration) => console.log('Service Worker: success registered', registration.scope))
-          .catch((error) => console.error('Service Worker: fail registered', error))
-      );
-      navigator.serviceWorker.addEventListener('message', event => {
-        if (event.data.type === 'REDIRECT_TO_BACKUP') {
-          window.location.href = event.data.url; // redirect to new domain
-        }
-      });
-    }
-  </script>
+  <!-- Service Worker disabled for static mirror -->
 
   <title>SUNWIN | Chơi Game Bài Đổi Thưởng Online Bản Web</title>
   <meta name="keywords" content="Sunwin, Web Sunwin, Game bài đổi thưởng">
