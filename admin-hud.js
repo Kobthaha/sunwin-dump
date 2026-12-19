@@ -79,10 +79,11 @@
 
   function isModuleRegistered(name) {
     try {
-      var entries = System.entries();
-      var found = false;
-      entries.forEach(function (value, key) { if (key === name) found = true; });
-      return found;
+      var entries = Array.from(System.entries());
+      for (var i = 0; i < entries.length; i++) {
+        if (entries[i][0] === name) return true;
+      }
+      return false;
     } catch (err) { return false; }
   }
 
