@@ -1,0 +1,1926 @@
+{
+ "https://cdnjs.cloudflare.com/ajax/libs/js-polyfills/0.1.42/polyfill.min.js": {
+  "status": "external",
+  "kind": "html-ref",
+  "referer": "https://web.sunwin.supplies/"
+ },
+ "https://web.sunwin.supplies/": {
+  "status": 200,
+  "kind": "seed",
+  "bytes": 26290,
+  "ctype": "text/html",
+  "referer": null,
+  "sha256": "cbfced5dafc37c9a02ff15d94e9580b30c6bb8288e77b0d92a1e71fc8ee82dc8",
+  "saved": "sunwin_dump/index.html"
+ },
+ "https://web.sunwin.supplies/sw.js": {
+  "status": 200,
+  "kind": "seed",
+  "bytes": 5843,
+  "ctype": "application/javascript",
+  "referer": null,
+  "sha256": "23638be9506ed7a1cebaf424d3b2089d41d339b9169500c7217ec0897f02b37a",
+  "saved": "sunwin_dump/sw.js"
+ },
+ "https://web.sunwin.supplies/style.e598y.css": {
+  "status": 200,
+  "kind": "seed",
+  "bytes": 4249,
+  "ctype": "text/css",
+  "referer": null,
+  "sha256": "a511baea3a6cff4fd742e1ba51735caba337963c8041d64f740f392f288b37f0",
+  "saved": "sunwin_dump/style.e598y.css"
+ },
+ "https://web.sunwin.supplies/fav_icons/site.webmanifest": {
+  "status": 200,
+  "kind": "seed",
+  "bytes": 426,
+  "ctype": "application/octet-stream",
+  "referer": null,
+  "sha256": "310b869434f0ee9d99a110e5ef6bfb41eac115bce2428f562ff5df14378519ff",
+  "saved": "sunwin_dump/fav_icons/site.webmanifest"
+ },
+ "https://web.sunwin.supplies/src/import-map.6f179.json": {
+  "status": 200,
+  "kind": "seed",
+  "bytes": 129,
+  "ctype": "application/json",
+  "referer": null,
+  "sha256": "d7ee5e6278ef77c63caa9047e2a5b75bdca70ca5a458542a285a13635ad95465",
+  "saved": "sunwin_dump/src/import-map.6f179.json"
+ },
+ "https://web.sunwin.supplies/fav_icons/apple-touch-icon.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 12948,
+  "ctype": "image/png",
+  "referer": "https://web.sunwin.supplies/",
+  "sha256": "d531a7cdd9a0518898770a169f2c298e25b74d0621e0ba9d52cf2e5254968f0e",
+  "saved": "sunwin_dump/fav_icons/apple-touch-icon.png"
+ },
+ "https://web.sunwin.supplies/fav_icons/icon-48x48.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 6706,
+  "ctype": "image/png",
+  "referer": "https://web.sunwin.supplies/",
+  "sha256": "2630f1439da8a585296bc2d45d6f548ae72e8a93d5cf50beb6a1b9af1e47775f",
+  "saved": "sunwin_dump/fav_icons/icon-48x48.png"
+ },
+ "https://web.sunwin.supplies/fav_icons/icon-32x32.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 3582,
+  "ctype": "image/png",
+  "referer": "https://web.sunwin.supplies/",
+  "sha256": "2d73b2bdec70d2195a1ced322f668d971ca153b7405909c413ac73657af4b6df",
+  "saved": "sunwin_dump/fav_icons/icon-32x32.png"
+ },
+ "https://web.sunwin.supplies/fav_icons/icon-16x16.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1488,
+  "ctype": "image/png",
+  "referer": "https://web.sunwin.supplies/",
+  "sha256": "f2b39a3e0fb0c44f2ecc1651eb0683564c4554e166fe4eb44c5a02928224a57a",
+  "saved": "sunwin_dump/fav_icons/icon-16x16.png"
+ },
+ "https://web.sunwin.supplies/.png": {
+  "status": 404,
+  "kind": "html-ref",
+  "bytes": 548,
+  "ctype": "text/html",
+  "referer": "https://web.sunwin.supplies/"
+ },
+ "https://play.sun.win/": {
+  "status": "ERR",
+  "kind": "html-ref",
+  "error": "HTTPSConnectionPool(host='play.sun.win', port=443): Read timed out. (read timeout=40)",
+  "referer": "https://web.sunwin.supplies/"
+ },
+ "https://www.googletagmanager.com/gtm.js?id=": {
+  "status": "external",
+  "kind": "html-ref",
+  "referer": "https://sunwin.supplies/"
+ },
+ "https://www.googletagmanager.com/ns.html?id=GTM-WTRJM4P": {
+  "status": "external",
+  "kind": "html-ref",
+  "referer": "https://sunwin.supplies/"
+ },
+ "https://sun88.win/": {
+  "status": "external",
+  "kind": "html-ref",
+  "referer": "https://sunwin.supplies/"
+ },
+ "https://register.dpma.de/DPMAregister/marke/register/3020251065442/DE": {
+  "status": "external",
+  "kind": "html-ref",
+  "referer": "https://sunwin.supplies/"
+ },
+ "https://register.dpma.de/DPMAregister/marke/register/3020251065469/DE": {
+  "status": "external",
+  "kind": "html-ref",
+  "referer": "https://sunwin.supplies/"
+ },
+ "https://www.dmca.com/r/9yy186d": {
+  "status": "external",
+  "kind": "html-ref",
+  "referer": "https://sunwin.supplies/"
+ },
+ "https://sunwin.supplies/": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 133068,
+  "ctype": "text/html;charset=utf-8",
+  "referer": "https://web.sunwin.supplies/",
+  "sha256": "c6a7399b624670acc5a7087b8e76feb53219758df9e2dc12ec8f41ed13c64069",
+  "saved": "sunwin_dump/index.html"
+ },
+ "https://web.sunwin.supplies/lib/common360_duo_fix_261219-1029.js": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 78002,
+  "ctype": "application/javascript",
+  "referer": "https://web.sunwin.supplies/",
+  "sha256": "d7119fdc603afa1274dee28c7ca19d6aecbccedf856a51ff36ed186d093f143c",
+  "saved": "sunwin_dump/lib/common360_duo_fix_261219-1029.js"
+ },
+ "https://web.sunwin.supplies/lib/howler.min.js": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 87843,
+  "ctype": "application/javascript",
+  "referer": "https://web.sunwin.supplies/",
+  "sha256": "d5b286e690110c47787e2f583c7601ac1e9e11ad205e8ae54bda7ea48a21b166",
+  "saved": "sunwin_dump/lib/howler.min.js"
+ },
+ "https://web.sunwin.supplies/src/polyfills.bundle.5adbf.js": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 14750,
+  "ctype": "application/javascript",
+  "referer": "https://web.sunwin.supplies/",
+  "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+  "saved": "sunwin_dump/src/polyfills.bundle.5adbf.js"
+ },
+ "https://web.sunwin.supplies/src/system.bundle.692e9.js": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 12028,
+  "ctype": "application/javascript",
+  "referer": "https://web.sunwin.supplies/",
+  "sha256": "f2c184ae5bfab28d52006d71c514f194360c18f51f32de916818973f7e680b07",
+  "saved": "sunwin_dump/src/system.bundle.692e9.js"
+ },
+ "https://web.sunwin.supplies/swipe.gif": {
+  "status": 200,
+  "kind": "css-ref",
+  "bytes": 160782,
+  "ctype": "image/gif",
+  "referer": "https://web.sunwin.supplies/style.e598y.css",
+  "sha256": "e787f2e12f87f37265832d8f79d6959153e7821cf6b7a0d27730084c1b7fefda",
+  "saved": "sunwin_dump/swipe.gif"
+ },
+ "https://web.sunwin.supplies/waiting.png": {
+  "status": 200,
+  "kind": "css-ref",
+  "bytes": 622,
+  "ctype": "image/png",
+  "referer": "https://web.sunwin.supplies/style.e598y.css",
+  "sha256": "7433ed40e673b9ac95776cdca7284bba102e714559a54561c2cda2bab08dde97",
+  "saved": "sunwin_dump/waiting.png"
+ },
+ "https://web.sunwin.supplies/touch.gif": {
+  "status": 200,
+  "kind": "css-ref",
+  "bytes": 43442,
+  "ctype": "image/gif",
+  "referer": "https://web.sunwin.supplies/style.e598y.css",
+  "sha256": "46ae29eee38828f4c2b4aec0ec540852ade51d4160c5e3ffc8f8275daf4556cc",
+  "saved": "sunwin_dump/touch.gif"
+ },
+ "https://web.sunwin.supplies/enterFullscreenBlank.png": {
+  "status": 200,
+  "kind": "css-ref",
+  "bytes": 147,
+  "ctype": "image/png",
+  "referer": "https://web.sunwin.supplies/style.e598y.css",
+  "sha256": "6dc2bb0b4223f8ec32d45d4b4a00f30c459446f970a08bbdae012d151aef8aab",
+  "saved": "sunwin_dump/enterFullscreenBlank.png"
+ },
+ "https://web.sunwin.supplies/exitFullscreenBlank.png": {
+  "status": 200,
+  "kind": "css-ref",
+  "bytes": 147,
+  "ctype": "image/png",
+  "referer": "https://web.sunwin.supplies/style.e598y.css",
+  "sha256": "6dc2bb0b4223f8ec32d45d4b4a00f30c459446f970a08bbdae012d151aef8aab",
+  "saved": "sunwin_dump/exitFullscreenBlank.png"
+ },
+ "https://web.sunwin.supplies/splashscreen.jpg": {
+  "status": 200,
+  "kind": "css-ref",
+  "bytes": 116,
+  "ctype": "image/jpeg",
+  "referer": "https://web.sunwin.supplies/style.e598y.css",
+  "sha256": "f7ec1e49685bb44cef6e85a6cebd4ba9fbdbf95cdeb069a17fdec4861f8b65a7",
+  "saved": "sunwin_dump/splashscreen.jpg"
+ },
+ "https://web.sunwin.supplies/cocos-js/cc.5d74c.js": {
+  "status": 200,
+  "kind": "import-map",
+  "bytes": 1949586,
+  "ctype": "application/javascript",
+  "referer": "https://web.sunwin.supplies/src/import-map.6f179.json",
+  "sha256": "96e661544877f0fc018ab5871966a0e581182f49ceaf053fea5cf974abc6b6fb",
+  "saved": "sunwin_dump/cocos-js/cc.5d74c.js"
+ },
+ "https://web.sunwin.supplies/cocos-js/wait-for-ammo-instantiation.7c7e2.js": {
+  "status": 200,
+  "kind": "import-map",
+  "bytes": 147,
+  "ctype": "application/javascript",
+  "referer": "https://web.sunwin.supplies/src/import-map.6f179.json",
+  "sha256": "8e9f59847f9bf502588afa985c4bc61d1973591f574775a4b4efa36fbe75b0c6",
+  "saved": "sunwin_dump/cocos-js/wait-for-ammo-instantiation.7c7e2.js"
+ },
+ "https://sunwin.supplies/libs/jquery-3.7.1.min.js": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 87533,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a",
+  "saved": "sunwin_dump/libs/jquery-3.7.1.min.js"
+ },
+ "https://sunwin.supplies/libs/slick.min.js": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 42863,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "0c7178cc6ca34fb18e30f070a5e7a1c287b2d7ccfcba2cfdf06e0f46eda55740",
+  "saved": "sunwin_dump/libs/slick.min.js"
+ },
+ "https://sunwin.supplies/libs/slick.css": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1776,
+  "ctype": "text/css; charset=utf-8",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "de1e399b07289f3b0a8d35142e363e128124a1185770e214e25e58030dad48e5",
+  "saved": "sunwin_dump/libs/slick.css"
+ },
+ "https://sunwin.supplies/images/form-bg.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 13268,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "b546110acd3a79aaacce3000bc3a695211a4b8930a7b264476e5b6c9a35707cc",
+  "saved": "sunwin_dump/images/form-bg.webp"
+ },
+ "https://sunwin.supplies/images/input-bg.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1426,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "12d8924a824865d58347d771bad0a1d68b5beb6a163e6257b427bad27dbc5c0e",
+  "saved": "sunwin_dump/images/input-bg.webp"
+ },
+ "https://sunwin.supplies/images/signup-bg.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 3922,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "6d2c841729c99e830b9d8054f1afc9b485052d917730a46af87211fa4f4bb45a",
+  "saved": "sunwin_dump/images/signup-bg.webp"
+ },
+ "https://sunwin.supplies/_nuxt/CI0Q400W.js": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 186393,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "98eb799838ee46d5b1119352cb8dc5ee610a40e81d52cf7a5d529a794a4211fb",
+  "saved": "sunwin_dump/_nuxt/CI0Q400W.js"
+ },
+ "https://sunwin.supplies/_nuxt/BFDs6Z9X.js": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 55573,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "cdebf124f865addd02929b2a506c38611220afad936a84d4a9915bad9a8b4aee",
+  "saved": "sunwin_dump/_nuxt/BFDs6Z9X.js"
+ },
+ "https://sunwin.supplies/_nuxt/B63BtaVv.js": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1301,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "242a4b834e5d2ac6d4fbe57f352e794aad1c27800b2b14ad9b71dd4c79eb0dc1",
+  "saved": "sunwin_dump/_nuxt/B63BtaVv.js"
+ },
+ "https://sunwin.supplies/_nuxt/Butn4xTX.js": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 5654,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "d24ca58977c4caea039fbbe2339c8c4b4fca01de9e9672a4fe644cef29f9a4cc",
+  "saved": "sunwin_dump/_nuxt/Butn4xTX.js"
+ },
+ "https://sunwin.supplies/_nuxt/BsNdodx7.js": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 10721,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "e42b9586b4889bc454395c0495555989fc9322a94c26eed4a53e53b5c0d40966",
+  "saved": "sunwin_dump/_nuxt/BsNdodx7.js"
+ },
+ "https://sunwin.supplies/_nuxt/BcXx1P9-.js": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 89,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "09010788846b2cf95dedb6e0199fcc260c1680d844099b38d3e0bdc664edaae6",
+  "saved": "sunwin_dump/_nuxt/BcXx1P9-.js"
+ },
+ "https://sunwin.supplies/favicon.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 70588,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "6b1186b09bb9104f266146b044c2b2b04d99b034832640441d24b6c49385344a",
+  "saved": "sunwin_dump/favicon.png"
+ },
+ "https://sunwin.supplies/apple-touch-icon.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 70588,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "6b1186b09bb9104f266146b044c2b2b04d99b034832640441d24b6c49385344a",
+  "saved": "sunwin_dump/apple-touch-icon.png"
+ },
+ "https://sunwin.supplies/manifest.json": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 492,
+  "ctype": "application/json",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "362f3925ae60a7c2a92b4a990a3da54d5e127214e58003e94df1f02f7a72ecce",
+  "saved": "sunwin_dump/manifest.json"
+ },
+ "https://sunwin.supplies/images/fb.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1828,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "cc874661519c21d5e60faa7be824356841a8f0d4c3efe874e6513bf316289d62",
+  "saved": "sunwin_dump/images/fb.webp"
+ },
+ "https://sunwin.supplies/images/telegram.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1576,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "b9876095b70ab44a344d3f740e52755fe18e6fa843fc15c2f33ea2123811c08e",
+  "saved": "sunwin_dump/images/telegram.webp"
+ },
+ "https://sunwin.supplies/images/message.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1408,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "0cff417a780c1816275a62564b44f982313abbe413ee4399ab6d42a213157278",
+  "saved": "sunwin_dump/images/message.webp"
+ },
+ "https://sunwin.supplies/images/download-icon.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 5248,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "dedc6ee19a35fa9efe194cb92a3b07532c869ec96ba84685c30e1000ac2b38b3",
+  "saved": "sunwin_dump/images/download-icon.png"
+ },
+ "https://sunwin.supplies/images/install-1111.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 61992,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "52b9c602ef750ba86371183ad366c93016cd12dfd8458c3d53d459fa23aecec4",
+  "saved": "sunwin_dump/images/install-1111.png"
+ },
+ "https://sunwin.supplies/images/main-logo.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 376896,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "c7fca0f57ea866584037fc05c1aff4c6c450f31d6905f0dd40821816de2779f6",
+  "saved": "sunwin_dump/images/main-logo.png"
+ },
+ "https://sunwin.supplies/images/sparkles.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 153200,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "ef089f64f05547c043a2e6c7b3e4d660afbf4a2680c4cde52e3db590e3fe5aeb",
+  "saved": "sunwin_dump/images/sparkles.png"
+ },
+ "https://sunwin.supplies/images/sun.win.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 14391,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "1eaa8bbb021a9b05fe53c4ed4b21ad15a6abbe4ea260906b903823dd76200f13",
+  "saved": "sunwin_dump/images/sun.win.png"
+ },
+ "https://sunwin.supplies/images/slogan-1111.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 22832,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "732e183f018cb10ff5f8865960c61c0ae8ea056556d1900c1b86e8e80d2887ed",
+  "saved": "sunwin_dump/images/slogan-1111.png"
+ },
+ "https://sunwin.supplies/images/tick.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 7971,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "29ac187ed60093c691b715761e8e97298348e6ba724b4baf20407ed999e23f2b",
+  "saved": "sunwin_dump/images/tick.png"
+ },
+ "https://sunwin.supplies/images/banner-1111-v1.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 133090,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "e81ec717b658b64e94dcb63be04c4f5da5a9ebc3f05df50c459e7591f5876370",
+  "saved": "sunwin_dump/images/banner-1111-v1.png"
+ },
+ "https://sunwin.supplies/ramos-dong-hanh-sunwin": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 116172,
+  "ctype": "text/html;charset=utf-8",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "c4ce72e6f8943e920c96142b1fbb8f78770f3fb8ecb3ec98d05d58bfa1bf18c5",
+  "saved": "sunwin_dump/ramos-dong-hanh-sunwin"
+ },
+ "https://sunwin.supplies/images/banner-ramos.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1001027,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "b44566f7d1eeed6f916bbeacc94e7385212643897bcbc8af144ccddd0c47209e",
+  "saved": "sunwin_dump/images/banner-ramos.png"
+ },
+ "https://sunwin.supplies/images/banner-phishing-updated.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 659304,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "4dc5e43486927b3cebc50f2f3f40c10dc6762004f7ea53986e753f81fcffb0ce",
+  "saved": "sunwin_dump/images/banner-phishing-updated.png"
+ },
+ "https://sunwin.supplies/images/phishing4.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 699639,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "f79860d8aa704be89f66c9d1173c4042b90c5f15293e48a58cc38d2a6cb58fd6",
+  "saved": "sunwin_dump/images/phishing4.png"
+ },
+ "https://sunwin.supplies/images/backlinks88.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 202408,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "2442ae5b22178f431cda4d79b1535037ac6bfe77134e0f0b102d626904653c91",
+  "saved": "sunwin_dump/images/backlinks88.png"
+ },
+ "https://sunwin.supplies/images/ios-icon.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1050,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "06914a8066533b65925e8ad65712d53dc9b522534b8199db2e788b99c1860551",
+  "saved": "sunwin_dump/images/ios-icon.webp"
+ },
+ "https://sunwin.supplies/images/android-icon.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1126,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "8fb11b0e30a15b823c18237ffc4d6b50de6254b2c8ccde395d2c4bb4f34f0c2c",
+  "saved": "sunwin_dump/images/android-icon.webp"
+ },
+ "https://sunwin.supplies/images/live-icon.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 4740,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "a7fc62e2ce590628aadea524c18f0163ae29b79f93f939a54c3194904feb74e0",
+  "saved": "sunwin_dump/images/live-icon.webp"
+ },
+ "https://sunwin.supplies/images/icon-sound.svg": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1485,
+  "ctype": "image/svg+xml",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "bdfd965a142f4bbca6a66a20a07ead01039d77c077a9605ab8ef4875b810c1c0",
+  "saved": "sunwin_dump/images/icon-sound.svg"
+ },
+ "https://sunwin.supplies/images/icon-unsound.svg": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1034,
+  "ctype": "image/svg+xml",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "e69bd1389bd274da93ce079e2a4a1fcc82694bb268d40a73570a1fff16dab809",
+  "saved": "sunwin_dump/images/icon-unsound.svg"
+ },
+ "https://sunwin.supplies/images/user.svg": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 308,
+  "ctype": "image/svg+xml",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "699114292e1bd4dd583613c79312c3dba6b1bbd69504e0675b9cbe750b4c491b",
+  "saved": "sunwin_dump/images/user.svg"
+ },
+ "https://sunwin.supplies/images/lock.svg": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 784,
+  "ctype": "image/svg+xml",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "3e9d1dc6a4541c9006da8d54af9b594e045cb6c26a9f651e0f507bcf4d283ad8",
+  "saved": "sunwin_dump/images/lock.svg"
+ },
+ "https://sunwin.supplies/images/divider.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 422,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "af8e24a5f8b88d854d28c165dd15580f046557bc7a9886d72fff497a94cd4b9e",
+  "saved": "sunwin_dump/images/divider.webp"
+ },
+ "https://sunwin.supplies/images/line.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 814,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "7e4823f057bd72b23aa5ab89758c0d7ab5fbf4d2b31a32db02243fe410f23be3",
+  "saved": "sunwin_dump/images/line.webp"
+ },
+ "https://sunwin.supplies/images/tick.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1766,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "adbe66cdba058a37c1f389689a81f4602efb333adb92563d7050a36f5ab49053",
+  "saved": "sunwin_dump/images/tick.webp"
+ },
+ "https://sunwin.supplies/images/phishing-live.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1286,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "d38ce9fda461aad4e5697a71404e4f0fd8b2a02ef62b524eafd8d1f9c7266009",
+  "saved": "sunwin_dump/images/phishing-live.webp"
+ },
+ "https://sunwin.supplies/images/ramos-icon.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 9631,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "10f45728ed2991795df4ee286cc03c309fa4337082ce7b2b16db2697d6e6c426",
+  "saved": "sunwin_dump/images/ramos-icon.png"
+ },
+ "https://sunwin.supplies/images/nhatvip.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 2962,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "ba2060a372e3f83ab54c84b4efac980ceec12e32eb9f8f17243febd5d5d21123",
+  "saved": "sunwin_dump/images/nhatvip.webp"
+ },
+ "https://sunwin.supplies/images/gemwin.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 3326,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "c0a6f7be6090096c9f13fbc72b27310a247586974afe6ab266594a2c59c2cabf",
+  "saved": "sunwin_dump/images/gemwin.webp"
+ },
+ "https://sunwin.supplies/images/zowin.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 3212,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "6c03fb0a229338c1de070ab5c78249bbad0730c68fd756d87452d6f1e7e071ab",
+  "saved": "sunwin_dump/images/zowin.webp"
+ },
+ "https://sunwin.supplies/images/sun88.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 2274,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "c3a8be9668c1f540cd462893beb2816b398b354c0679982cc15f07ba2f3dd5b6",
+  "saved": "sunwin_dump/images/sun88.webp"
+ },
+ "https://sunwin.supplies/images/logo-ambassador.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 28438,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "818f178b20163c4aa5b3cf555b110fedf28bf15b3b40f44be3753bdd927585bf",
+  "saved": "sunwin_dump/images/logo-ambassador.png"
+ },
+ "https://sunwin.supplies/images/ramos-sun-mb-3.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 144163,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "5cd89a7cf8d065cd436d496094cd18cc872a84a8287120285a5b415bf8a0329b",
+  "saved": "sunwin_dump/images/ramos-sun-mb-3.png"
+ },
+ "https://sunwin.supplies/images/button-more.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 25673,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "1a3a67a23b9f693c7d9c9f86777a9305c899eb12fd8de619ab417d9fbd0f4924",
+  "saved": "sunwin_dump/images/button-more.png"
+ },
+ "https://sunwin.supplies/images/ramos-sun-mb-2.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 221791,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "d18fbbd93b1369a99dadff667c7c9856b12bce7be34b09fd6bcdaf1fcda6eb36",
+  "saved": "sunwin_dump/images/ramos-sun-mb-2.png"
+ },
+ "https://sunwin.supplies/images/ramos-sun-mb-1.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 101184,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "269511d6dbb50118085bece6db8645ac655ca6252428a15daeb5fd49365e06c1",
+  "saved": "sunwin_dump/images/ramos-sun-mb-1.png"
+ },
+ "https://sunwin.supplies/images/sun01.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 36450,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "92824f026ad9d2f1788530a3a072f2848ac55a35e9083a9bb63d2bf081fd5301",
+  "saved": "sunwin_dump/images/sun01.webp"
+ },
+ "https://sunwin.supplies/images/icon01.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1010,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "33ea2860dc1dca782af10a7752dcbccba31c3badc6323ca717e84294a5cec436",
+  "saved": "sunwin_dump/images/icon01.webp"
+ },
+ "https://sunwin.supplies/images/icon02.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1168,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "3652e579b0f8992a153f4f9fa1d55ab23293ab5b1bef23af414c6357b3b652d1",
+  "saved": "sunwin_dump/images/icon02.webp"
+ },
+ "https://sunwin.supplies/images/icon03.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1042,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "25f660abe0cdedde01f049b86a91ef44f3d6afc3fa58b1f645ea9c7156e4f1cb",
+  "saved": "sunwin_dump/images/icon03.webp"
+ },
+ "https://sunwin.supplies/images/icon04.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1084,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "d3932788577b07de907d6a6713da83ca05ea4c7dbcae07edc2289fe46dbecacb",
+  "saved": "sunwin_dump/images/icon04.webp"
+ },
+ "https://sunwin.supplies/images/icon05.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1090,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "1f33a94ba74b4b5f626a021b5f9ccd296285e5d90f0332eff039c1940e39d602",
+  "saved": "sunwin_dump/images/icon05.webp"
+ },
+ "https://sunwin.supplies/images/icon06.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1190,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "9d0a2224f68f70dab9875da75e7cd3eab3001eae3b0a610321e2978928295b43",
+  "saved": "sunwin_dump/images/icon06.webp"
+ },
+ "https://sunwin.supplies/images/operating-system.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 6700,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "85eb508aa3b30ed7f4c18b11fe9e9907c8567fed73d0183ce8df8fae5667ff82",
+  "saved": "sunwin_dump/images/operating-system.webp"
+ },
+ "https://sunwin.supplies/images/deposit-withdrawal.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 6274,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "f66f121c90e3224bfce0f1c1ac79f89d526d9233864aa7c7939ba3e356e63deb",
+  "saved": "sunwin_dump/images/deposit-withdrawal.png"
+ },
+ "https://sunwin.supplies/images/game01.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 26692,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "bd9b3f36597be7124714de8029333bfae62123d8eda7a8c99b8c08c1fcad9d72",
+  "saved": "sunwin_dump/images/game01.webp"
+ },
+ "https://sunwin.supplies/images/game02.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 20298,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "d8d4765465daabd61aeef8cf491cbaf44b5f61c570c3af24691ff346945705fe",
+  "saved": "sunwin_dump/images/game02.webp"
+ },
+ "https://sunwin.supplies/images/game03.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 22602,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "5991783fb636865376ee47ba216aef2e1a959c0f23a2bb077be8229ecef1ffcf",
+  "saved": "sunwin_dump/images/game03.webp"
+ },
+ "https://sunwin.supplies/images/game04.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 26892,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "0ceb8cc824c299d7a7c96215d9a60a88939bf5749b63fef9e0e3690e74ca5df4",
+  "saved": "sunwin_dump/images/game04.webp"
+ },
+ "https://sunwin.supplies/images/game05.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 24820,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "045e6eb2f5ff7293bdc0212406e9afdda3c8c30863faee9af97313efbe52835d",
+  "saved": "sunwin_dump/images/game05.webp"
+ },
+ "https://sunwin.supplies/images/game06.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 22404,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "0fa9d30df543db60e63efc7dc53ed29d8b6cfb4f7ac4ad7d34db27b1e38aa0d9",
+  "saved": "sunwin_dump/images/game06.webp"
+ },
+ "https://sunwin.supplies/images/game07.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 27328,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "b635d0a7fc7060161a696eb2427a7e3f2f266b0627d356143c674535270a6ee2",
+  "saved": "sunwin_dump/images/game07.webp"
+ },
+ "https://sunwin.supplies/images/game08.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 25896,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "6c0063cd2594c5c509dd79b1d4d9220f8c5fbcc493d549b771e93bd25b751b2a",
+  "saved": "sunwin_dump/images/game08.webp"
+ },
+ "https://sunwin.supplies/images/game09.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 22582,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "f8e2bb7b012699415fb7043ce0b8f86b5d57b1938b738b2fabcdc3219fa792a6",
+  "saved": "sunwin_dump/images/game09.webp"
+ },
+ "https://sunwin.supplies/images/game10.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 22334,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "038e0cc9fabc952f93f8d8d34dcfca06773be13107ebe05241883b5fb1c13136",
+  "saved": "sunwin_dump/images/game10.webp"
+ },
+ "https://sunwin.supplies/images/game11.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 20976,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "93d82c4c71c11db58da8a9e2d76a5b9e5a4c3459f230e1c93a9f31ed0d6f833f",
+  "saved": "sunwin_dump/images/game11.webp"
+ },
+ "https://sunwin.supplies/images/game12.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 21896,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "36dd3837010da76452a642f191a2093d9f49b8831ac70be1a40d503bcd167802",
+  "saved": "sunwin_dump/images/game12.webp"
+ },
+ "https://sunwin.supplies/images/game13.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 25784,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "068cecbe8f2cb6e0554b670b4ee064a41f21430b9e953f438834fbf96ba4c623",
+  "saved": "sunwin_dump/images/game13.webp"
+ },
+ "https://sunwin.supplies/images/game14.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 21842,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "c7ee25388ac123135ded1e3a0b9fca6e814dfd6be324bfcf5d4b3f446daecde3",
+  "saved": "sunwin_dump/images/game14.webp"
+ },
+ "https://sunwin.supplies/images/game15.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 31566,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "f3d9402271b518cf218068416f47236700caea211d5c6a57d01f8f1f29a7896e",
+  "saved": "sunwin_dump/images/game15.webp"
+ },
+ "https://sunwin.supplies/images/image01.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 21462,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "b2fb063c966463d7ac3a2aecc82bef7df9a4c28327ad04bf4b98e24574c1f46e",
+  "saved": "sunwin_dump/images/image01.webp"
+ },
+ "https://sunwin.supplies/images/image02.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 150992,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "2ed5b9892da73ced581e94151731b7566caadfc4f305391de2a77ee0b24005c2",
+  "saved": "sunwin_dump/images/image02.webp"
+ },
+ "https://sunwin.supplies/images/mini-game.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 31568,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "b4fc279b4967ca475cea94fca8ddb602fa8c26a2ce270436d4350b73a97e01fc",
+  "saved": "sunwin_dump/images/mini-game.webp"
+ },
+ "https://sunwin.supplies/images/security01.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 22870,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "f4537a02751cd25e7a3c8f38142f3228ba92e67c193caeabf5038dd6c53f6c12",
+  "saved": "sunwin_dump/images/security01.webp"
+ },
+ "https://sunwin.supplies/images/security02.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 16912,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "51051df962072c53eafc6d696def82f1807d1e0d534184f938d6a78b79c56af8",
+  "saved": "sunwin_dump/images/security02.webp"
+ },
+ "https://sunwin.supplies/images/customer-service.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 30318,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "c4209f056ff745e0874855d5d471755a0e31799fb4890f0a61f474e419850094",
+  "saved": "sunwin_dump/images/customer-service.webp"
+ },
+ "https://sunwin.supplies/images/scroll-top.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 2034,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "e0401d8c59c48631a204da07907bd639da5640861cae345da2eb12d90d0bb539",
+  "saved": "sunwin_dump/images/scroll-top.webp"
+ },
+ "https://sunwin.supplies/images/img-float.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 125199,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "b0b20fafa8024b40efa840798acbafc0fbf2558705b98d239f423190d46da634",
+  "saved": "sunwin_dump/images/img-float.png"
+ },
+ "https://sunwin.supplies/images/close.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1800,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "746d0d45fb455a647d6053fb50b6cdd71c30c81a4b79f257775688a00f14b872",
+  "saved": "sunwin_dump/images/close.webp"
+ },
+ "https://sunwin.supplies/images/logo-sp.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 29480,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "bd418885a70b3a002e2940175b978f13ac6a8d343a9313631cadf7e1d2ad37e8",
+  "saved": "sunwin_dump/images/logo-sp.webp"
+ },
+ "https://sunwin.supplies/images/logo-step.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 9250,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "fcba9abfa41ab9dbdff2d64f9353cc9ab9bc318bc5fe4acd7ac42adb8066ec57",
+  "saved": "sunwin_dump/images/logo-step.webp"
+ },
+ "https://sunwin.supplies/images/icon-close-insapp.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 362,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "0d537ce1dff72766ff0fa1e9a9e1e3a0237155e79c377ca17bff99ee58d78db8",
+  "saved": "sunwin_dump/images/icon-close-insapp.webp"
+ },
+ "https://sunwin.supplies/images/hd-apk1.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 24136,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "52b496d35d2ab0ca173fe3749a53a50c265221107bac59ab2a3d2fc175d31c72",
+  "saved": "sunwin_dump/images/hd-apk1.webp"
+ },
+ "https://sunwin.supplies/images/hd-apk2.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 29584,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "3e00515384bf2987b0e5f71c0688444b0280ef7b892da235fbd4a2c92e285762",
+  "saved": "sunwin_dump/images/hd-apk2.webp"
+ },
+ "https://sunwin.supplies/images/hd-apk3.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 30122,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "4a7d788a68807dee4ec8393af231f3f6a9875c9bb7922f277db713c84f8f0680",
+  "saved": "sunwin_dump/images/hd-apk3.webp"
+ },
+ "https://sunwin.supplies/images/hd-apk4.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 29304,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "7be6ea5089a492b3743c1b960f49ec8da72739f1910c27a4b1948e7517372939",
+  "saved": "sunwin_dump/images/hd-apk4.webp"
+ },
+ "https://sunwin.supplies/images/hd-apk5.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 41378,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "f34eb99b913dea2e20674db6f2b36b0de080d703a04b0d29fedd8b9dbe11f8fe",
+  "saved": "sunwin_dump/images/hd-apk5.webp"
+ },
+ "https://sunwin.supplies/images/hd-apk6.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 77790,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "3d90052ce6be6d08f892d952b4eaa342d8e36a89dd194c9f252836717c94bd8f",
+  "saved": "sunwin_dump/images/hd-apk6.webp"
+ },
+ "https://sunwin.supplies/images/hd-apk7.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 27664,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "c89e34b3af3bc182395b84ece1e2f6c641dae11a7d4d3b9fda3bf796fad48883",
+  "saved": "sunwin_dump/images/hd-apk7.webp"
+ },
+ "https://sunwin.supplies/images/hd-apk8.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 82700,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "a6d3c1ea281dbb6132acd11625253add80284278b79900b1f0970e742bf582af",
+  "saved": "sunwin_dump/images/hd-apk8.webp"
+ },
+ "https://sunwin.supplies/images/logo.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 26880,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "e6a511c3070886e7e9db9081e472faf1d105c7cb03be1f16b296b5c004aa1fe3",
+  "saved": "sunwin_dump/images/logo.webp"
+ },
+ "https://sunwin.supplies/chinh-sach-bao-mat": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 108697,
+  "ctype": "text/html;charset=utf-8",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "51e1f9d1f54dbc063af5e06ffefb9c3384987c7fb3fbe21874987336c0381aaa",
+  "saved": "sunwin_dump/chinh-sach-bao-mat"
+ },
+ "https://sunwin.supplies/chinh-sach-cookies": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 108691,
+  "ctype": "text/html;charset=utf-8",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "c5f04e986bd4fe5b27321870925667462971cab8b60b05612137716ec03dc8dd",
+  "saved": "sunwin_dump/chinh-sach-cookies"
+ },
+ "https://sun.win": {
+  "status": "external",
+  "kind": "html-ref",
+  "referer": "https://sunwin.supplies/faq"
+ },
+ "https://sunwin.supplies/faq": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 109761,
+  "ctype": "text/html;charset=utf-8",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "0b875cf2b2f4c5b935596d70efb766d787c87a20be21638f5066e95b1365c45d",
+  "saved": "sunwin_dump/faq"
+ },
+ "https://sunwin.supplies/images/online-support.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 11692,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "2a2ff2a27a4685a4f9d8be50f71c864b7d4d7ad051b1393fe41efa5dadd19761",
+  "saved": "sunwin_dump/images/online-support.webp"
+ },
+ "https://sunwin.supplies/gioi-thieu": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 110672,
+  "ctype": "text/html;charset=utf-8",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "7dc837bea95ae754db453eb03c3172a7f84c5c1c4906409fdf130f624062845d",
+  "saved": "sunwin_dump/gioi-thieu"
+ },
+ "https://sunwin.supplies/thong-bao": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 103949,
+  "ctype": "text/html;charset=utf-8",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "daa8094d197f25fae5f59904e5e2c95199f3e0f7c7d67f8cb0685a216bd1fd0c",
+  "saved": "sunwin_dump/thong-bao"
+ },
+ "https://sunwin.supplies/images/dma.webp": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 5692,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "526393e5f335b06640b7514e2a1412ee1000027f72a429f9e23ccbb960843d33",
+  "saved": "sunwin_dump/images/dma.webp"
+ },
+ "https://sunwin.supplies/cac-dieu-khoan-su-dung": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 111169,
+  "ctype": "text/html;charset=utf-8",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "feb544fae8578ee29006a06141b006fa2a1d11ed42476d2b32649e81de8edc48",
+  "saved": "sunwin_dump/cac-dieu-khoan-su-dung"
+ },
+ "https://sunwin.supplies/mien-tru-trach-nhiem": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 110776,
+  "ctype": "text/html;charset=utf-8",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "20d24545177ee3663c5bafa5d5b93fda097ddbab273493551ae2bd905b2ab73e",
+  "saved": "sunwin_dump/mien-tru-trach-nhiem"
+ },
+ "https://sunwin.supplies/choi-co-trach-nhiem": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 111065,
+  "ctype": "text/html;charset=utf-8",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "2d30535d55f3b3407bfff4074e63950d60fa6fe95c3e5fd4085539872575eadd",
+  "saved": "sunwin_dump/choi-co-trach-nhiem"
+ },
+ "https://sunwin.supplies/tin-tuc": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 103826,
+  "ctype": "text/html;charset=utf-8",
+  "referer": "https://sunwin.supplies/",
+  "sha256": "06c338ddd566bd9796f8a6d48bc8fddfdd8c9eca46dbba944b3daf089245334d",
+  "saved": "sunwin_dump/tin-tuc"
+ },
+ "https://web.sunwin.supplies/images/rect_Panel.png": {
+  "status": 404,
+  "kind": "js-ref",
+  "bytes": 548,
+  "ctype": "text/html",
+  "referer": "https://web.sunwin.supplies/lib/common360_duo_fix_261219-1029.js"
+ },
+ "https://web.sunwin.supplies/images/Border_500x310.png": {
+  "status": 404,
+  "kind": "js-ref",
+  "bytes": 548,
+  "ctype": "text/html",
+  "referer": "https://web.sunwin.supplies/lib/common360_duo_fix_261219-1029.js"
+ },
+ "https://web.sunwin.supplies/images/Border_360x680.png": {
+  "status": 404,
+  "kind": "js-ref",
+  "bytes": 548,
+  "ctype": "text/html",
+  "referer": "https://web.sunwin.supplies/lib/common360_duo_fix_261219-1029.js"
+ },
+ "https://web.sunwin.supplies/images/rect_Scoll.png": {
+  "status": 404,
+  "kind": "js-ref",
+  "bytes": 548,
+  "ctype": "text/html",
+  "referer": "https://web.sunwin.supplies/lib/common360_duo_fix_261219-1029.js"
+ },
+ "https://web.sunwin.supplies/images/Btn_Close.png": {
+  "status": 404,
+  "kind": "js-ref",
+  "bytes": 548,
+  "ctype": "text/html",
+  "referer": "https://web.sunwin.supplies/lib/common360_duo_fix_261219-1029.js"
+ },
+ "https://web.sunwin.supplies/share/lib.js": {
+  "status": 404,
+  "kind": "js-ref",
+  "bytes": 548,
+  "ctype": "text/html",
+  "referer": "https://web.sunwin.supplies/lib/common360_duo_fix_261219-1029.js"
+ },
+ "https://web.sunwin.supplies/config-enc-v2.json": {
+  "status": 404,
+  "kind": "js-ref",
+  "bytes": 548,
+  "ctype": "text/html",
+  "referer": "https://web.sunwin.supplies/lib/common360_duo_fix_261219-1029.js"
+ },
+ "import:": {
+  "status": "ERR",
+  "kind": "system-import",
+  "error": "No connection adapters were found for 'import:'",
+  "referer": "https://web.sunwin.supplies/src/system.bundle.692e9.js"
+ },
+ "https://web.sunwin.supplies/cocos-js/instantiated-dc11797e.js": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 836489,
+  "ctype": "application/javascript",
+  "referer": "https://web.sunwin.supplies/cocos-js/cc.5d74c.js",
+  "sha256": "a19c94f66849a71a23776b721aa19914094c71ef7ee6614e88b473b750d6818c",
+  "saved": "sunwin_dump/cocos-js/instantiated-dc11797e.js"
+ },
+ "https://sunwin.supplies/_nuxt/Cc8lF1rG.js": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 8379,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/_nuxt/CI0Q400W.js",
+  "sha256": "bd872c43f07413e5ac8112de947a4ec1d36aaa802bafa777d10bdb9cf63d7fd4",
+  "saved": "sunwin_dump/_nuxt/Cc8lF1rG.js"
+ },
+ "https://sunwin.supplies/_nuxt/CINerrsV.js": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 84,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/_nuxt/CI0Q400W.js",
+  "sha256": "0d3987c30dc792c1546988251e932461f4d33216802d9b7d55930e54a8cfff96",
+  "saved": "sunwin_dump/_nuxt/CINerrsV.js"
+ },
+ "https://sunwin.supplies/_nuxt/DT_o9C3v.js": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 288,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/_nuxt/CI0Q400W.js",
+  "sha256": "4fcf59341cb1d516ff97e85cb7bc2be0890401fcfededbbe5fdfaf5e554b693a",
+  "saved": "sunwin_dump/_nuxt/DT_o9C3v.js"
+ },
+ "https://sunwin.supplies/_nuxt/DM6BmVHG.js": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 1353,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/_nuxt/CI0Q400W.js",
+  "sha256": "65c5dbf72430ecbfe8c157052ba35c657c2bf29ba4e8e8b5b8f78c2b46309d6d",
+  "saved": "sunwin_dump/_nuxt/DM6BmVHG.js"
+ },
+ "https://sunwin.supplies/_nuxt/DlAUqK2U.js": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 91,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/_nuxt/CI0Q400W.js",
+  "sha256": "cb85b0f263dbe24e857338301c0627076592e9f1f1a5662929f86d2c126444aa",
+  "saved": "sunwin_dump/_nuxt/DlAUqK2U.js"
+ },
+ "https://sunwin.supplies/_nuxt/DocAhtUZ.js": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 2704,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/_nuxt/CI0Q400W.js",
+  "sha256": "4f84058cdc03f161d6afab2968358f8d38d427923c8191584d77e112931360ee",
+  "saved": "sunwin_dump/_nuxt/DocAhtUZ.js"
+ },
+ "https://sunwin.supplies/_nuxt/DnYKSwrM.js": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 9258,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/_nuxt/CI0Q400W.js",
+  "sha256": "67f1408469744c1c80132beb6cc76e5dd72c9430e693362610b173102e57cb45",
+  "saved": "sunwin_dump/_nuxt/DnYKSwrM.js"
+ },
+ "https://sunwin.supplies/_nuxt/D3q_ilX9.js": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 4365,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/_nuxt/CI0Q400W.js",
+  "sha256": "0bd79db3a605ce14cff2cbb52910a4c82a0b2c9a03d54787a3d4b82b196a9d3e",
+  "saved": "sunwin_dump/_nuxt/D3q_ilX9.js"
+ },
+ "https://sunwin.supplies/_nuxt/D3rJoVJW.js": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 3902,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/_nuxt/CI0Q400W.js",
+  "sha256": "6dd142144b5ec920776374521f6b41a536d6ccea5f1a857605f27a09ec39eb3d",
+  "saved": "sunwin_dump/_nuxt/D3rJoVJW.js"
+ },
+ "https://sunwin.supplies/_nuxt/BaLgIisz.js": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 6840,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/_nuxt/CI0Q400W.js",
+  "sha256": "a39ccf21675ecd0a3374466b95e4e275b80312abdfae74f4d78522a579d88ffd",
+  "saved": "sunwin_dump/_nuxt/BaLgIisz.js"
+ },
+ "https://sunwin.supplies/_nuxt/DLylYgEw.js": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 6917,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/_nuxt/CI0Q400W.js",
+  "sha256": "86fc96d52d84e0a3dcefd88ea9e9884495442403baa492127b7a6d0d0872be1f",
+  "saved": "sunwin_dump/_nuxt/DLylYgEw.js"
+ },
+ "https://sunwin.supplies/_nuxt/B5a0wDxg.js": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 9560,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/_nuxt/CI0Q400W.js",
+  "sha256": "3f50336c03e30d77a5e788b3da0e87e68272d8655ff5ade68f3cf3d3e65883ff",
+  "saved": "sunwin_dump/_nuxt/B5a0wDxg.js"
+ },
+ "https://sunwin.supplies/_nuxt/DL55zJ87.js": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 9176,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/_nuxt/CI0Q400W.js",
+  "sha256": "33538168350f751274cd8e16978ada1e1ffb423a6950f8a2c95a3314a4a21564",
+  "saved": "sunwin_dump/_nuxt/DL55zJ87.js"
+ },
+ "https://sunwin.supplies/_nuxt/CPshXCUw.js": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 9493,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/_nuxt/CI0Q400W.js",
+  "sha256": "333ba0e21e68fb903c286ba8a444c625a37a334166cbdf643e9cf59e9b8a6e88",
+  "saved": "sunwin_dump/_nuxt/CPshXCUw.js"
+ },
+ "https://sunwin.supplies/_nuxt/0UPUQ7UI.js": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 17563,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/_nuxt/CI0Q400W.js",
+  "sha256": "f2bbae90d9c628e1befb29cacdbda8791d678f24d8e7d4df581b9979acfaef11",
+  "saved": "sunwin_dump/_nuxt/0UPUQ7UI.js"
+ },
+ "https://sunwin.supplies/_nuxt/DiwIAFMQ.js": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 3762,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/_nuxt/CI0Q400W.js",
+  "sha256": "d9956ab62f1f2c81c3358ea2ef419b9744332e3a7f4de691613ae3a265166c02",
+  "saved": "sunwin_dump/_nuxt/DiwIAFMQ.js"
+ },
+ "https://sunwin.supplies/_nuxt/DqmzBmpM.js": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 3397,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/_nuxt/CI0Q400W.js",
+  "sha256": "a299912aec5711a9d1f8e999d99a2cd68b83e35af70e570fd013f333501065ed",
+  "saved": "sunwin_dump/_nuxt/DqmzBmpM.js"
+ },
+ "https://sunwin.supplies/_nuxt/builds/latest.json": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 71,
+  "ctype": "application/json",
+  "referer": "https://sunwin.supplies/_nuxt/CI0Q400W.js",
+  "sha256": "781fa4b8166b9c436e868611f117a02ae5927d3823f18e783e28c1c262628d4d",
+  "saved": "sunwin_dump/_nuxt/builds/latest.json"
+ },
+ "https://sunwin.supplies/images/success-icon.png": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 11909,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/_nuxt/BFDs6Z9X.js",
+  "sha256": "3dc8fbedd85b3fa42372eee6ebe163ae9264aa500bcba112b9c1af8b9a7dd62c",
+  "saved": "sunwin_dump/images/success-icon.png"
+ },
+ "https://sunwin.supplies/images/congrats.png": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 20460,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/_nuxt/BFDs6Z9X.js",
+  "sha256": "c06ad11ccfbb41fb3a5c22225c102040d0c396749f1c32892ff8df1f6f7802a2",
+  "saved": "sunwin_dump/images/congrats.png"
+ },
+ "https://sunwin.supplies/images/popup-line.png": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 852,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/_nuxt/BFDs6Z9X.js",
+  "sha256": "eed9073db3ab7d928d577d9264796e6d08d4000e589f16c157d1e58bcd88afd3",
+  "saved": "sunwin_dump/images/popup-line.png"
+ },
+ "https://sunwin.supplies/images/popup-btn.png": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 58258,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/_nuxt/BFDs6Z9X.js",
+  "sha256": "e42783be34924458f2f27226c8d3b615a13e13cd5d22698b449b8c520575eb07",
+  "saved": "sunwin_dump/images/popup-btn.png"
+ },
+ "https://sunwin.supplies/images/install-android.png": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 63055,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/_nuxt/BsNdodx7.js",
+  "sha256": "4f44d68f6a68eb1ffcc133a5a537f78b9e0278a36f48891facace9241129e59c",
+  "saved": "sunwin_dump/images/install-android.png"
+ },
+ "https://sunwin.supplies/images/install-apk.webp": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 8524,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/_nuxt/BsNdodx7.js",
+  "sha256": "994a72c0554021ac08ef4ab317d82615181a6a78e5a6de8e40ae3bc8cb328201",
+  "saved": "sunwin_dump/images/install-apk.webp"
+ },
+ "https://sunwin.supplies/images/install-ios.webp": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 8944,
+  "ctype": "image/webp",
+  "referer": "https://sunwin.supplies/_nuxt/BsNdodx7.js",
+  "sha256": "be8d7b0391d44d8b36a0c54b61765a949b7480f0246c1d4365f7a891fa0a50d2",
+  "saved": "sunwin_dump/images/install-ios.webp"
+ },
+ "https://sunwin.supplies/_nuxt/CqDbEFy1.js": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 25836,
+  "ctype": "text/javascript; charset=utf-8",
+  "referer": "https://sunwin.supplies/_nuxt/BsNdodx7.js",
+  "sha256": "8f010f93ec13f7ab43835e067f15342db5c6ad6fc5fab6568fd64cd25c45b003",
+  "saved": "sunwin_dump/_nuxt/CqDbEFy1.js"
+ },
+ "https://sunwin.supplies/images/ramos/1111.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 4933,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "7712e7274a8998787e50b3e7772a1575694b555ee19ee0189678d92ab91f2dc6",
+  "saved": "sunwin_dump/images/ramos/1111.png"
+ },
+ "https://sunwin.supplies/images/ramos/badge-check.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 2364,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "7acf5dcc225deb3460d0ee9693e369ada07587b906e8f70dd240e7479b4c66cc",
+  "saved": "sunwin_dump/images/ramos/badge-check.png"
+ },
+ "https://sunwin.supplies/images/ramos/main.jpg": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 305899,
+  "ctype": "image/jpeg",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "01ef6354cbdf234705f16b4688b674c451dff8d1abe9a3af46accb3e83e31dae",
+  "saved": "sunwin_dump/images/ramos/main.jpg"
+ },
+ "https://sunwin.supplies/images/ramos/hero-main.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 440544,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "2abc27d51c19ee4470923aa88bd9d4d8be95cd71240b7e583655bbd0391c9803",
+  "saved": "sunwin_dump/images/ramos/hero-main.png"
+ },
+ "https://sunwin.supplies/images/ramos/hero-logo-overlay.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 208758,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "955d2e67c7ffdc423cdd524e64d0f9a8c6fe1b0c01e6ee50afa1c42caa8c2c2d",
+  "saved": "sunwin_dump/images/ramos/hero-logo-overlay.png"
+ },
+ "https://sunwin.supplies/videos/hero-video-thumb.mp4": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 20369360,
+  "ctype": "video/mp4",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "fd35e51fd83188c819b634446460a0a1529e681db96bb99cd5b75943560da677",
+  "saved": "sunwin_dump/videos/hero-video-thumb.mp4"
+ },
+ "https://sunwin.supplies/images/ramos/bg-star-blur.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 939194,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "b1572fc89b79967043b8b8131f455348222fee9cbc2ad40efa2de28775b2a05f",
+  "saved": "sunwin_dump/images/ramos/bg-star-blur.png"
+ },
+ "https://sunwin.supplies/images/ramos/bg-star-blur-sp.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 918303,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "44e5ee563be39f1b784511f1a01778f41bbe83c7aac2b1ee0df7a71f21681c34",
+  "saved": "sunwin_dump/images/ramos/bg-star-blur-sp.png"
+ },
+ "https://sunwin.supplies/videos/star-1.mp4": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 4582675,
+  "ctype": "video/mp4",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "2c8fa99937221d6a9bb2d9bc6b1f90797ef501125e60b8de380202196d9a53fa",
+  "saved": "sunwin_dump/videos/star-1.mp4"
+ },
+ "https://sunwin.supplies/images/ramos/play.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 608,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "800a9aed44b0b3663ab02eb1d4072772880971ea39c6ef5e9c308d065df4046a",
+  "saved": "sunwin_dump/images/ramos/play.png"
+ },
+ "https://sunwin.supplies/videos/star-2.mp4": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 8750523,
+  "ctype": "video/mp4",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "4fc36fa50049fb2abe8f57cb5f9bd594f590e6786717232cd184eca8552112a5",
+  "saved": "sunwin_dump/videos/star-2.mp4"
+ },
+ "https://sunwin.supplies/videos/star-3.mp4": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 7447790,
+  "ctype": "video/mp4",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "57021bc8d7d3826628eafbce2f5b40b9ea6eb027a0d4ec82131776bc1a5a893e",
+  "saved": "sunwin_dump/videos/star-3.mp4"
+ },
+ "https://sunwin.supplies/videos/star-4.mp4": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 8181468,
+  "ctype": "video/mp4",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "cd83fee76f1077dbe9a3cccae13f0cf114c5894343ce5c3931b1bed45451c059",
+  "saved": "sunwin_dump/videos/star-4.mp4"
+ },
+ "https://sunwin.supplies/images/ramos/bg-ambassador.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 927092,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "7d509c7890f78d54f3f9cfa4c328c265b3083643657c01cb2e1ecd6e92829978",
+  "saved": "sunwin_dump/images/ramos/bg-ambassador.png"
+ },
+ "https://sunwin.supplies/images/ramos/bg-ambassador-sp.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 879619,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "5b6bbcaf32422ff0b0115bc7d9db8941f8abef07f1a7197f1b794dd4f380de78",
+  "saved": "sunwin_dump/images/ramos/bg-ambassador-sp.png"
+ },
+ "https://sunwin.supplies/images/ramos/ambassador-1.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 785225,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "6f470bbd7cbb3935fc4a2ce3caa77b0545453db6687132505bca30326aa778a2",
+  "saved": "sunwin_dump/images/ramos/ambassador-1.png"
+ },
+ "https://sunwin.supplies/images/ramos/ambassador-2.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1216574,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "4c6ed21fe32a6cbb491726e8c4ff01d41be6b215f752ee0b7f20d73887fbc8b8",
+  "saved": "sunwin_dump/images/ramos/ambassador-2.png"
+ },
+ "https://sunwin.supplies/images/ramos/ambassador-2-sp.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 3037417,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "4e60f045c7feaf72986583feef4f4c8536a26903ef2fde8d8b441380cd75b554",
+  "saved": "sunwin_dump/images/ramos/ambassador-2-sp.png"
+ },
+ "https://sunwin.supplies/images/ramos/bg-brave.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 697580,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "f5734aded18788c436c97619e7868a5107f965cd4d9e1d784ea006f5636c9da7",
+  "saved": "sunwin_dump/images/ramos/bg-brave.png"
+ },
+ "https://sunwin.supplies/images/ramos/bg-brave-sp.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 2796417,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "62ed2ccc1e159398f09637f6bc73fbb84e9b7a8987eb7135071b24571534e0a0",
+  "saved": "sunwin_dump/images/ramos/bg-brave-sp.png"
+ },
+ "https://sunwin.supplies/images/ramos/brave-1.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 271204,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "7eb97174f02692a3c8ca2fe08ac8d0e12a7e1864fc0ff95123d0f7e209f14b32",
+  "saved": "sunwin_dump/images/ramos/brave-1.png"
+ },
+ "https://sunwin.supplies/images/ramos/brave-sign.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 27363,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "d4bbdc454b0afb2597891f6375f520e1a6c8bf67706d2c196b5ac1668e5c03ec",
+  "saved": "sunwin_dump/images/ramos/brave-sign.png"
+ },
+ "https://sunwin.supplies/images/ramos/brave-2.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 368117,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "b16707f2f7d43622cb3d02fa61f924ebc1186cd60f7866149ade40aa0bc425da",
+  "saved": "sunwin_dump/images/ramos/brave-2.png"
+ },
+ "https://sunwin.supplies/images/ramos/bg-gallery-blur.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 816423,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "49b51b729b9003936964f6eb5a14ed07c1a6a3d521ffd82adde27528a46c6fad",
+  "saved": "sunwin_dump/images/ramos/bg-gallery-blur.png"
+ },
+ "https://sunwin.supplies/images/ramos/bg-gallery-blur-sp.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 319817,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "ed801e135fd01fbb73a8a6679e21b2c48ee739738ccc0364888c6d62267ef3be",
+  "saved": "sunwin_dump/images/ramos/bg-gallery-blur-sp.png"
+ },
+ "https://sunwin.supplies/images/ramos/gallery-1.jpg": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 544432,
+  "ctype": "image/jpeg",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "b480bdae6ab00fae0320fcb7b046a575eb0a14ab61d50f94467f720273fa55c2",
+  "saved": "sunwin_dump/images/ramos/gallery-1.jpg"
+ },
+ "https://sunwin.supplies/images/ramos/gallery-2.jpg": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 240413,
+  "ctype": "image/jpeg",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "1eff056e28f83b15d72543a881fd60010b6df8358f17e9ba7e5972f6cf19b416",
+  "saved": "sunwin_dump/images/ramos/gallery-2.jpg"
+ },
+ "https://sunwin.supplies/images/ramos/gallery-3.jpg": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 238159,
+  "ctype": "image/jpeg",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "d53f754fffd272b46e71ed705719a4034529fc5903cecb78ccb55f982e5d4b0c",
+  "saved": "sunwin_dump/images/ramos/gallery-3.jpg"
+ },
+ "https://sunwin.supplies/images/ramos/bg-achievement.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 643752,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "7d4f775561ffb598cf8e2109963adeb81c69c88b8ff2152872b9e33cf68a604e",
+  "saved": "sunwin_dump/images/ramos/bg-achievement.png"
+ },
+ "https://sunwin.supplies/images/ramos/achievement-1.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 308133,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "dd20df17770931509b2f710f4fa87dd83b059a8fe6777283f28566399670c925",
+  "saved": "sunwin_dump/images/ramos/achievement-1.png"
+ },
+ "https://sunwin.supplies/images/ramos/event-1.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 625063,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "b449d820025d26a48e32736fbf4ea1321c98449cadf2194fa0b469d90cb42479",
+  "saved": "sunwin_dump/images/ramos/event-1.png"
+ },
+ "https://sunwin.supplies/images/ramos/event-2.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1551832,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "659dfd878b95d6198353b205e14c71bc600a047ac14a53c53572e1809223ec31",
+  "saved": "sunwin_dump/images/ramos/event-2.png"
+ },
+ "https://sunwin.supplies/images/ramos/event-3.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 160551,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/ramos-dong-hanh-sunwin",
+  "sha256": "890d407e590785eb96b140c992bc8b848f7ab731de3ea1154aeab05437fedf5e",
+  "saved": "sunwin_dump/images/ramos/event-3.png"
+ },
+ "https://sunwin.supplies/images/back-btn.png": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 5095,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/chinh-sach-bao-mat",
+  "sha256": "6fcb52d983b56356567e7ab32995426d25b2d02057e1a5d77b3f56c0df3a64b6",
+  "saved": "sunwin_dump/images/back-btn.png"
+ },
+ "https://sunwin.supplies/cdn-cgi/l/email-protection": {
+  "status": 404,
+  "kind": "html-ref",
+  "bytes": 4732,
+  "ctype": "text/html",
+  "referer": "https://sunwin.supplies/gioi-thieu"
+ },
+ "https://sunwin.supplies/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js": {
+  "status": 200,
+  "kind": "html-ref",
+  "bytes": 1239,
+  "ctype": "application/javascript",
+  "referer": "https://sunwin.supplies/gioi-thieu",
+  "sha256": "2595496fe48df6fcf9b1bc57c29a744c121eb4dd11566466bc13d2e52e6bbcc8",
+  "saved": "sunwin_dump/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+ },
+ "https://web.sunwin.supplies/cocos-js/bullet.wasm-0de3632c.js": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 152,
+  "ctype": "application/javascript",
+  "referer": "https://web.sunwin.supplies/cocos-js/instantiated-dc11797e.js",
+  "sha256": "7e7e67ff037f7b18674f557cd75461a1205f51d339ca001dd087694a35663861",
+  "saved": "sunwin_dump/cocos-js/bullet.wasm-0de3632c.js"
+ },
+ "https://web.sunwin.supplies/cocos-js/bullet.cocos-49647f2e.js": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 766165,
+  "ctype": "application/javascript",
+  "referer": "https://web.sunwin.supplies/cocos-js/instantiated-dc11797e.js",
+  "sha256": "9331eb8d9229b6fe0be972154b1308bf03232619e0db12cd7fae99292440b437",
+  "saved": "sunwin_dump/cocos-js/bullet.cocos-49647f2e.js"
+ },
+ "https://sunwin.supplies/images/read-more.png": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 19294,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/_nuxt/D3q_ilX9.js",
+  "sha256": "dfb4e3d3b7d073ffd216859d34c0583a1391465f28bc8bd30121b20cb160f440",
+  "saved": "sunwin_dump/images/read-more.png"
+ },
+ "https://sunwin.supplies/images/default.png": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 7882,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/_nuxt/D3q_ilX9.js",
+  "sha256": "489264006ff2a9a744ede862ca6da10baeab6af97bd89370b590f41aa50e94c5",
+  "saved": "sunwin_dump/images/default.png"
+ },
+ "https://sunwin.supplies/images/ramos/hero-video-thumb.png": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 642517,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/_nuxt/0UPUQ7UI.js",
+  "sha256": "99a19d242cab945822647acc663178571a995352654899f5a4ab663678da5482",
+  "saved": "sunwin_dump/images/ramos/hero-video-thumb.png"
+ },
+ "https://sunwin.supplies/images/ramos/star-thumb.png": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 178368,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/_nuxt/0UPUQ7UI.js",
+  "sha256": "d608df23d6ff9e145ba8df22fdb15ea1a85066a355902a0a548060118e8a7dc8",
+  "saved": "sunwin_dump/images/ramos/star-thumb.png"
+ },
+ "https://sunwin.supplies/images/ramos/star-thumb02.png": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 141588,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/_nuxt/0UPUQ7UI.js",
+  "sha256": "e6ac73f24c12fb1ab798f728577cc236fa885a5baf605b970ad8b3b0e54a3cff",
+  "saved": "sunwin_dump/images/ramos/star-thumb02.png"
+ },
+ "https://sunwin.supplies/images/ramos/star-thumb03.png": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 228088,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/_nuxt/0UPUQ7UI.js",
+  "sha256": "2fa2310d2d79eaf290450620d1474d5cb61ccd9cdefebf7e8f86ec0e26f38ff1",
+  "saved": "sunwin_dump/images/ramos/star-thumb03.png"
+ },
+ "https://sunwin.supplies/images/ramos/star-thumb04.png": {
+  "status": 200,
+  "kind": "js-ref",
+  "bytes": 200820,
+  "ctype": "image/png",
+  "referer": "https://sunwin.supplies/_nuxt/0UPUQ7UI.js",
+  "sha256": "04c02dc431e3f4f5128e19fab7b07341679e0cd6a20a6af8b660e0acca1db3ba",
+  "saved": "sunwin_dump/images/ramos/star-thumb04.png"
+ }
+}

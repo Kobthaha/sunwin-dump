@@ -1,0 +1,1 @@
+import{f as s,C as m,i as e}from"./CI0Q400W.js";function c(){const{config:n,load:t}=m();s(()=>{t()});const a=e(()=>n.value?.LPConfigs?.domainName||""),i=e(()=>{const o=a.value;return o?o.charAt(0).toUpperCase()+o.slice(1):""});return{domainName:a,domainNameCapitalized:i}}export{c as u};
