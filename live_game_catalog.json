@@ -1,0 +1,1431 @@
+{
+  "fetchedAt": 1797714013250,
+  "source": "https://cfg.azhkthg1.com/acs?command=get-bid&distId=7807adaf-78e9-47d9-bba2-310b3f2d3449&versionId=20&platformId=4&appId=cbb8dbe7-112f-4015-871d-7d553e2dbeac",
+  "counts": {
+    "creatorGames": 49,
+    "slotGames": 4,
+    "bundles": 97
+  },
+  "games": {
+    "creatorGames": [
+      {
+        "gameID": 400,
+        "gameName": "fish",
+        "position": 0,
+        "type": 1
+      },
+      {
+        "gameID": 300,
+        "gameName": "sb",
+        "position": 0,
+        "type": 1,
+        "isLandscape": false
+      },
+      {
+        "gameID": 506,
+        "gameName": "sunphung",
+        "position": 0,
+        "type": 1
+      },
+      {
+        "gameID": 313,
+        "gameName": "volta",
+        "position": 0,
+        "type": 1
+      },
+      {
+        "gameID": 325,
+        "gameName": "voltas",
+        "position": 0,
+        "type": 1
+      },
+      {
+        "gameID": 507,
+        "gameName": "rongho",
+        "position": 0,
+        "type": 1
+      },
+      {
+        "gameID": 501,
+        "gameName": "sunrong",
+        "position": 0,
+        "type": 1,
+        "gameDisplayName": "Sun Rồng",
+        "isLandscape": false
+      },
+      {
+        "gameID": 407,
+        "gameName": "taiphu",
+        "position": 0,
+        "type": 1
+      },
+      {
+        "gameID": 14,
+        "gameName": "xdtl",
+        "position": 1,
+        "type": 1
+      },
+      {
+        "gameID": 305,
+        "gameName": "txlivestream",
+        "position": 1,
+        "type": 1
+      },
+      {
+        "gameID": 306,
+        "gameName": "xdlivestream",
+        "position": 1,
+        "type": 1,
+        "gameDisplayName": "Xóc Dĩa Livestream"
+      },
+      {
+        "gameID": 16,
+        "gameName": "baucualocthu",
+        "position": 1,
+        "type": 1,
+        "gameDisplayName": "Bầu Cua Lộc Thú"
+      },
+      {
+        "gameID": 323,
+        "gameName": "c5baucualive",
+        "position": 1,
+        "type": 2
+      },
+      {
+        "gameID": 320,
+        "gameName": "c5rongholive",
+        "position": 1,
+        "type": 2
+      },
+      {
+        "gameID": 324,
+        "gameName": "c5bcrlive",
+        "position": 1,
+        "type": 2
+      },
+      {
+        "gameID": 321,
+        "gameName": "c5xdlive",
+        "position": 1,
+        "type": 2
+      },
+      {
+        "gameID": 322,
+        "gameName": "c5sicbolive",
+        "position": 1,
+        "type": 2
+      },
+      {
+        "gameID": 329,
+        "gameName": "c5xdjackpot",
+        "position": 1,
+        "type": 2
+      },
+      {
+        "gameID": 328,
+        "gameName": "c5bcrlongbao",
+        "position": 1,
+        "type": 2
+      },
+      {
+        "gameID": 327,
+        "gameName": "c5txjackpotlive",
+        "position": 1,
+        "type": 2
+      },
+      {
+        "gameID": 418,
+        "gameName": "ongdo",
+        "position": 2,
+        "type": 1
+      },
+      {
+        "gameID": 421,
+        "gameName": "natra",
+        "position": 2,
+        "type": 1
+      },
+      {
+        "gameID": 412,
+        "gameName": "taydu",
+        "position": 2,
+        "type": 1,
+        "isLandscape": false
+      },
+      {
+        "gameID": 411,
+        "gameName": "tuthanthu",
+        "position": 2,
+        "type": 1,
+        "isLandscape": false
+      },
+      {
+        "gameID": 330,
+        "gameName": "lansinhphuquy",
+        "position": 2,
+        "type": 2
+      },
+      {
+        "gameID": 433,
+        "gameName": "frankenstein",
+        "position": 2,
+        "type": 2,
+        "isLandscape": false
+      },
+      {
+        "gameID": 431,
+        "gameName": "santahaudau",
+        "position": 2,
+        "type": 2
+      },
+      {
+        "gameID": 432,
+        "gameName": "momotaro",
+        "position": 2,
+        "type": 2
+      },
+      {
+        "gameID": 415,
+        "gameName": "keno",
+        "position": 3,
+        "type": 1
+      },
+      {
+        "gameID": 427,
+        "gameName": "roulette",
+        "position": 3,
+        "type": 1,
+        "gameDisplayName": "Roulette"
+      },
+      {
+        "gameID": 12,
+        "gameName": "baucua",
+        "position": 3,
+        "type": 1,
+        "gameDisplayName": "Bầu Cua"
+      },
+      {
+        "gameID": 426,
+        "gameName": "pokeraof",
+        "position": 4,
+        "type": 1,
+        "gameDisplayName": "Poker AOF"
+      },
+      {
+        "gameID": 404,
+        "gameName": "xeng",
+        "position": 4,
+        "type": 1
+      },
+      {
+        "gameID": 422,
+        "gameName": "xidealer",
+        "position": 4,
+        "type": 2
+      },
+      {
+        "gameID": 420,
+        "gameName": "bacckimtai",
+        "position": 4,
+        "type": 2
+      },
+      {
+        "gameID": 402,
+        "gameName": "coup",
+        "position": 4,
+        "type": 2,
+        "gameDisplayName": "Cờ Úp",
+        "isLandscape": false
+      },
+      {
+        "gameID": 408,
+        "gameName": "chan",
+        "position": 4,
+        "type": 2,
+        "gameDisplayName": "Chắn"
+      },
+      {
+        "gameID": 303,
+        "gameName": "lodenhanh",
+        "position": 4,
+        "type": 1,
+        "gameDisplayName": "Lô Đề Nhanh"
+      },
+      {
+        "gameID": 302,
+        "gameName": "lode",
+        "position": 4,
+        "type": 1
+      },
+      {
+        "gameID": 250,
+        "gameName": "evo",
+        "position": 4,
+        "type": 2,
+        "isLandscape": false
+      },
+      {
+        "gameID": 251,
+        "gameName": "via",
+        "position": 4,
+        "type": 2,
+        "isLandscape": false
+      },
+      {
+        "gameID": 252,
+        "gameName": "sexy",
+        "position": 4,
+        "type": 2,
+        "isLandscape": false
+      },
+      {
+        "gameID": 253,
+        "gameName": "vivo",
+        "position": 4,
+        "type": 2,
+        "isLandscape": false
+      },
+      {
+        "gameID": 256,
+        "gameName": "dreamgaming",
+        "position": 4,
+        "type": 2,
+        "isLandscape": false
+      },
+      {
+        "gameID": 257,
+        "gameName": "pragmatic",
+        "position": 4,
+        "type": 2,
+        "isLandscape": false
+      },
+      {
+        "gameID": 254,
+        "gameName": "btisport",
+        "position": 4,
+        "type": 2,
+        "isLandscape": false
+      },
+      {
+        "gameID": 255,
+        "gameName": "sabasport",
+        "position": 4,
+        "type": 2,
+        "isLandscape": false
+      },
+      {
+        "gameID": 435,
+        "gameName": "c5roulettebigwin",
+        "position": 1,
+        "type": 2
+      },
+      {
+        "gameID": 258,
+        "gameName": "s88",
+        "position": 4,
+        "type": 2,
+        "isLandscape": false
+      }
+    ],
+    "slotGames": [
+      {
+        "gameID": 218,
+        "gameName": "avenger",
+        "manifestURL": "",
+        "imageURL": "",
+        "version": 8
+      },
+      {
+        "gameID": 217,
+        "gameName": "haitac",
+        "manifestURL": "",
+        "imageURL": "",
+        "version": 7
+      },
+      {
+        "gameID": 205,
+        "gameName": "thuycung",
+        "manifestURL": "http://api.2ahvqkxsuzrrlvqigar8.com/resources/daoca/project.manifest",
+        "imageURL": "http://2ahvqkxsuzrrlvqigar8.com/resources/daoca/daoca_icon.png",
+        "version": 5
+      },
+      {
+        "gameID": 204,
+        "gameName": "thantai",
+        "manifestURL": "http://api.2ahvqkxsuzrrlvqigar8.com/resources/sparta/project.manifest",
+        "imageURL": "http://api.2ahvqkxsuzrrlvqigar8.com/resources/sparta/sparta_icon.png",
+        "version": 2
+      }
+    ]
+  },
+  "servers": [
+    {
+      "udtPort": 9923,
+      "tcpPort": 9923,
+      "websocketEndpoint": "wss://wscard.azhkthg1.net/websocket4",
+      "binaryWebsocketEndpoint": "wss://ws-card04.azhkthg1.net/wsbinary3",
+      "host": "tcp3.azhkthg1.net",
+      "id": 3
+    },
+    {
+      "udtPort": 9923,
+      "tcpPort": 9923,
+      "websocketEndpoint": "wss://ws-card04.azhkthg1.net/websocket",
+      "binaryWebsocketEndpoint": "wss://ws-card04.azhkthg1.net/wsbinary4",
+      "host": "tcp-card04.azhkthg1.net",
+      "id": 4
+    }
+  ],
+  "miniGameServer": {
+    "udtPort": 9922,
+    "tcpPort": 9922,
+    "websocketEndpoint": "wss://websocket.azhkthg1.net/websocket",
+    "host": "minitcp.azhkthg1.net",
+    "id": 1,
+    "binaryWebsocketEndpoint": "wss://websocket.azhkthg1.net/wsbinary"
+  },
+  "cardGameServer2": {
+    "udtPort": 9923,
+    "tcpPort": 9923,
+    "websocketEndpoint": "wss://wscard.azhkthg1.net/websocket3",
+    "binaryWebsocketEndpoint": "wss://ws-card04.azhkthg1.net/wsbinary2",
+    "host": "tcp4.azhkthg1.net",
+    "id": 2
+  },
+  "livestreamConfigs": {
+    "xd_livestream_ws_url": "wss://ws-xocdia-ls.azhkthg1.com/websocket",
+    "tx_livestream_ws_url": "wss://ws-taixiu-ls.azhkthg1.com/websocket",
+    "baccarat_livestream_ws_url": "wss://livearena.azhkthg1.net/bcr",
+    "xdtt_livestream_ws_url": "wss://livearena.azhkthg1.net/xdtt",
+    "tx88_livestream_ws_url": "wss://livecasino.azhkthg1.net/websocket",
+    "get_stream_token_url": "https://api100.azhkthg1.net/gameapi/public/livestream/stream",
+    "phising_livestream_ws_url": "wss://livearena.azhkthg1.net/lobby",
+    "baccarat8_livestream_ws_url": "wss://livearena.azhkthg1.net/bcr8",
+    "enable_popup_phissing": true,
+    "video_cdn_url": "https://replay.azhkthg1.pro/",
+    "enable_popup_idol": false
+  },
+  "sportConfigs": {
+    "ws_sport_domain": "wss://wssport.azhkthg1.com/websocket",
+    "top_sport_domain": "https://api100.azhkthg1.net/gameapi/public/sb/ranking",
+    "sb_daga_ws_url": "wss://cofi-ws.sportb2.com",
+    "sb_daga_agent_domain": "https://cofibeui.sportb2.com/cf-be",
+    "sb_daga_video_url": "https://vuivita.sb21.net/?streaming=true&custom=true"
+  },
+  "sport_domain": "https://sport.azhkthg1.com/",
+  "ws_sport_domain": "wss://wssport.azhkthg1.com/websocket",
+  "xgames": {
+    "sun_phung_ws_url": "wss://xgame.azhkthg1.net/sun-phung",
+    "dragon_ball_ws_url": "wss://xgame.azhkthg1.net/sun-rong",
+    "dragon_tiger_ws_url": "wss://xgame.azhkthg1.net/dragon-tiger"
+  },
+  "ncc_games": {
+    "api": "https://api100.azhkthg1.net/gameapi",
+    "app_url": "https://webview.gmwinz.net/internal/livestream_page/ncc_games_fullscreen.html",
+    "web_url": "internal/livestream_page/ncc_games_fullscreen.html",
+    "via_webmobile": "internal/livestream_page/landingPage_via.html",
+    "api_saba": "https://sport.azhkthg1.com/",
+    "minigame_web_url": "provider-game/play/index.html",
+    "minigame_app_url": "https://webview.gmwinz.net/provider-game/play/index.html"
+  },
+  "loginConfig": {
+    "sun.win": {
+      "tokenEndpoint": "https://login.sunwin.stream/auth/token",
+      "authorizationEndpoint": "https://login.sunwin.stream/auth/authorize",
+      "clientId": "sun.win"
+    },
+    "nhat.vip": {
+      "tokenEndpoint": "https://login.nhatvip.mba/auth/token",
+      "authorizationEndpoint": "https://login.nhatvip.mba/auth/authorize",
+      "clientId": "nhat.vip"
+    },
+    "zo.win": {
+      "tokenEndpoint": "https://login.zowin.money/auth/token",
+      "authorizationEndpoint": "https://login.zowin.money/auth/authorize",
+      "clientId": "zo.win"
+    }
+  },
+  "servers_lp": [
+    {
+      "udtPort": 9923,
+      "tcpPort": 9923,
+      "websocketEndpoint": "wss://wscard.azhkthg1.net/websocket4",
+      "binaryWebsocketEndpoint": "wss://ws-card04.azhkthg1.net/wsbinary3",
+      "host": "tcp3.azhkthg1.net",
+      "id": 3
+    },
+    {
+      "udtPort": 9923,
+      "tcpPort": 9923,
+      "websocketEndpoint": "wss://ws-card04.azhkthg1.net/websocket",
+      "binaryWebsocketEndpoint": "wss://ws-card04.azhkthg1.net/wsbinary4",
+      "host": "tcp-card04.azhkthg1.net",
+      "id": 4
+    }
+  ],
+  "bundleManifest": {
+    "base": {
+      "md5": "c288ed37a55eb97718cbeaaf785ea84f",
+      "version": "70499",
+      "deps": [
+        "internal",
+        "main"
+      ],
+      "versionNumber": "3.4.0"
+    },
+    "base-betting-game": {
+      "md5": "6b1a6d852fc7c8f9bd534bfb0cf85a88",
+      "version": "73527",
+      "deps": [],
+      "versionNumber": "1.0.5"
+    },
+    "base-card": {
+      "md5": "c3b728910e681e3189ebdbdf6913ba42",
+      "version": "095b0",
+      "deps": [
+        "base"
+      ],
+      "versionNumber": "1.0.7"
+    },
+    "base-card-game": {
+      "md5": "ae3c431e949789e32c66b1209a65a10a",
+      "version": "5325c",
+      "deps": [
+        "base",
+        "base-emotions",
+        "base-tableview",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.1.4"
+    },
+    "base-emotions": {
+      "md5": "9436ef973b7f781caf9d20eee8aa87f3",
+      "version": "7e587",
+      "deps": [],
+      "versionNumber": "1.0.2"
+    },
+    "base-nohu": {
+      "md5": "2973f1358e2fcbc6b5695eb2f31e8270",
+      "version": "12c91",
+      "deps": [],
+      "versionNumber": "1.0.1"
+    },
+    "base-popup": {
+      "md5": "3e8fac5773a13b9b9c5962f818bf56d3",
+      "version": "4f6a4",
+      "deps": [
+        "base",
+        "internal",
+        "lobby",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.6.6"
+    },
+    "base-tableview": {
+      "md5": "0d43b94b7088c5d499450405784a8191",
+      "version": "2b3e4",
+      "deps": [
+        "base",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.1.8"
+    },
+    "baucua": {
+      "md5": "aaf02209692154cc93df5089355f9fd0",
+      "version": "80e9e",
+      "deps": [
+        "base",
+        "base-betting-game",
+        "base-emotions",
+        "base-nohu",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.5"
+    },
+    "baucualocthu": {
+      "md5": "eb6ccd439fc2e85e92f7cc23bacb9f30",
+      "version": "2ac1c",
+      "deps": [
+        "base",
+        "dual",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.1.0"
+    },
+    "binh": {
+      "md5": "e8260fe191a02e823e83254aa91cbdfd",
+      "version": "59e55",
+      "deps": [
+        "base",
+        "base-card",
+        "base-card-game",
+        "base-emotions",
+        "base-tableview",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.5"
+    },
+    "blackjack": {
+      "md5": "af7dc09ce54f5577d227ebd7f907a562",
+      "version": "75893",
+      "deps": [
+        "base",
+        "base-card",
+        "base-card-game",
+        "base-emotions",
+        "base-tableview",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.9"
+    },
+    "cc-common": {
+      "md5": "bb0c2c12186cb24388393ae236e67ec0",
+      "version": "f477b",
+      "deps": [
+        "base",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.2.1"
+    },
+    "cc30-bacc-kimtai-3971": {
+      "md5": "d1f671d61228a3d48397ff2c8ac283c2",
+      "version": "66017",
+      "deps": [
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.0"
+    },
+    "cc30-chan-7992": {
+      "md5": "689e959ea057f9ee804949fc79939121",
+      "version": "8a2e1",
+      "deps": [
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.1"
+    },
+    "cc30-co-up-7993": {
+      "md5": "31669031efe11b2c735878a9b97d06a7",
+      "version": "1f1f4",
+      "deps": [
+        "base",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.4"
+    },
+    "cc30-fish4-1993": {
+      "md5": "388940ecde9ecb8382411ce101c6f4cd",
+      "version": "96b1f",
+      "deps": [
+        "internal"
+      ],
+      "versionNumber": "1.1.4"
+    },
+    "cc30-keno-3995": {
+      "md5": "c0afd7fba61271c2d11b5d1a76e6d0a9",
+      "version": "9acc3",
+      "deps": [
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.0"
+    },
+    "cc30-natra-9929": {
+      "md5": "224fd8139802d7ff0a6604860f40013e",
+      "version": "6c927",
+      "deps": [
+        "base",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.1"
+    },
+    "cc30-ongdo-9932": {
+      "md5": "4dc16ef8d605cbcb053254b1a9d28ede",
+      "version": "c9ac3",
+      "deps": [
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.0"
+    },
+    "cc30-poker-aof-7985": {
+      "md5": "652d87e9244c92d7e71a45adae6a0280",
+      "version": "2667c",
+      "deps": [
+        "base"
+      ],
+      "versionNumber": "1.0.0"
+    },
+    "cc30-roulette-3D-3959": {
+      "md5": "af75765c095d3e00b72bd856beaa4472",
+      "version": "c91e2",
+      "deps": [
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.0"
+    },
+    "cc30-sicbo-taiphu-3979": {
+      "md5": "4f40c105b5ae0d0343f81b004805fe6f",
+      "version": "ce008",
+      "deps": [
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.1"
+    },
+    "cc30-tayduthankhi2-9947": {
+      "md5": "c8332632080ec5cd83332802cf8ebdc8",
+      "version": "9bdc4",
+      "deps": [
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.1"
+    },
+    "cc30-tuthanthu-9948": {
+      "md5": "772da0fc5986b2caf766f1fa8833c074",
+      "version": "9cbf7",
+      "deps": [
+        "base",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.2"
+    },
+    "cc30-xeng-3985": {
+      "md5": "905cc7b12072d084d83d1b33bf83c927",
+      "version": "0d38f",
+      "deps": [
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.0"
+    },
+    "cc30-xi-hoang-gia-3966": {
+      "md5": "0eacc2905b096d4f71b84c636bf9cc64",
+      "version": "c7ad1",
+      "deps": [
+        "base",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.1"
+    },
+    "dragonball": {
+      "md5": "26ea07e10ff487288109f89ca274c659",
+      "version": "bebf3",
+      "deps": [
+        "base",
+        "base-nohu",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.7"
+    },
+    "dual": {
+      "md5": "dfdd6e61c25f5ab934d3d7347fdca55c",
+      "version": "b071f",
+      "deps": [
+        "base",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.3.6"
+    },
+    "ico-game-pack1": {
+      "md5": "7eb680a3f020036d50d546d824b8c03a",
+      "version": "f2e33",
+      "deps": [],
+      "versionNumber": "1.6.5"
+    },
+    "ico-game-pack1-high-res": {
+      "md5": "1202659938747c31aa0dfe048304e374",
+      "version": "6c230",
+      "deps": [],
+      "versionNumber": "1.6.3"
+    },
+    "ico-game-pack2": {
+      "md5": "54edb4bb6505d78afdb00f2ea6e7865f",
+      "version": "a3cbb",
+      "deps": [],
+      "versionNumber": "1.6.5"
+    },
+    "ico-game-pack2-high-res": {
+      "md5": "9b1111f7572fbbcb57e842b92020650e",
+      "version": "c7fd7",
+      "deps": [],
+      "versionNumber": "1.5.4"
+    },
+    "lieng": {
+      "md5": "60686134128df7a919cde35523e127a9",
+      "version": "5d56a",
+      "deps": [
+        "base",
+        "base-card",
+        "base-card-game",
+        "base-emotions",
+        "base-tableview",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.6"
+    },
+    "lobby": {
+      "md5": "932cc3085e852ab5858b9e5acde58e08",
+      "version": "685ac",
+      "deps": [
+        "base",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "4.1.9"
+    },
+    "lode": {
+      "md5": "6a9fcef2d29856356a6ca6ab7e121656",
+      "version": "5cb24",
+      "deps": [
+        "base",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.9"
+    },
+    "lodesieutoc": {
+      "md5": "6c815f00fdd132233606238a557f87e5",
+      "version": "42415",
+      "deps": [
+        "base",
+        "minigame"
+      ],
+      "versionNumber": "1.1.0"
+    },
+    "minigame": {
+      "md5": "2b1699e3c0e5cb647a19ca4784198b46",
+      "version": "25b3d",
+      "deps": [
+        "base",
+        "internal",
+        "main"
+      ],
+      "versionNumber": "2.6.6"
+    },
+    "mock": {
+      "md5": "f59769917cb74a3aa97feecd74fb2ad6",
+      "version": "86b71",
+      "deps": [],
+      "versionNumber": "1.0.3"
+    },
+    "phom": {
+      "md5": "7db2ad3b108cf56b9be64d78db06db62",
+      "version": "c65d3",
+      "deps": [
+        "base",
+        "base-card",
+        "base-card-game",
+        "base-emotions",
+        "base-tableview",
+        "main"
+      ],
+      "versionNumber": "1.0.6"
+    },
+    "poker": {
+      "md5": "411daa95b9719d8eef71207616274d5f",
+      "version": "89cfa",
+      "deps": [
+        "base",
+        "base-card",
+        "base-card-game",
+        "base-emotions",
+        "base-tableview",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.1.0"
+    },
+    "sam": {
+      "md5": "6d2b42b1d8b53df4377c34cadeb12022",
+      "version": "176b1",
+      "deps": [
+        "base",
+        "base-card-game",
+        "base-emotions",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.9"
+    },
+    "sicbolivestream": {
+      "md5": "aaaee2ee57adcce1a6d4e1e1ce5593a0",
+      "version": "ee8f9",
+      "deps": [
+        "base",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.2.5"
+    },
+    "slot_avenger": {
+      "md5": "4ab76dc8124b779107cb02d1136aa0a8",
+      "version": "b4ef1",
+      "deps": [
+        "base",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.5"
+    },
+    "slot_haitac": {
+      "md5": "2c3da37637464594608fb11539e66a1a",
+      "version": "ccd99",
+      "deps": [
+        "base",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.4"
+    },
+    "slot_kimcuong": {
+      "md5": "919ce832d88d292bc292343cadfd318b",
+      "version": "9ef41",
+      "deps": [
+        "base",
+        "base-nohu",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.8"
+    },
+    "slot_mnpk": {
+      "md5": "cfe589267224f27dbbe15fc18c12c864",
+      "version": "77e5c",
+      "deps": [
+        "base",
+        "base-card",
+        "base-nohu",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.9"
+    },
+    "slot_thantai": {
+      "md5": "55da8c3261a2d55864ef9d4a0751e0b4",
+      "version": "eac37",
+      "deps": [
+        "base",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.5"
+    },
+    "slot_thuycung": {
+      "md5": "3b979edfc74531c9441df4c12e0cd19d",
+      "version": "b4d6c",
+      "deps": [
+        "base",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.4"
+    },
+    "slot_trenduoi": {
+      "md5": "4ad867604435fe25bd77db8f4a8ba435",
+      "version": "c2c6a",
+      "deps": [
+        "base",
+        "base-nohu",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.8"
+    },
+    "sportbook": {
+      "md5": "bace8b97679efeeec8862f34dc4baeed",
+      "version": "cc0a4",
+      "deps": [
+        "base",
+        "internal",
+        "minigame"
+      ],
+      "versionNumber": "1.1.1"
+    },
+    "superdragonball": {
+      "md5": "a0214d455d5429684bf8b911232b0f66",
+      "version": "12c83",
+      "deps": [
+        "base",
+        "dual",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.1.8"
+    },
+    "tai_xiu_livestream": {
+      "md5": "9227a11187d8057cd7ce32fd78ab25da",
+      "version": "a417e",
+      "deps": [
+        "base",
+        "dual",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.3.9"
+    },
+    "tlmn": {
+      "md5": "00835cec2cdb65a06cb947effa2c483b",
+      "version": "1c638",
+      "deps": [
+        "base",
+        "base-card-game",
+        "base-emotions",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.9"
+    },
+    "tx-xingau-anim": {
+      "md5": "fc6e505b773218c7bc5a0d840097b4cd",
+      "version": "c96e6",
+      "deps": [],
+      "versionNumber": "1.0.2"
+    },
+    "volta_game": {
+      "md5": "e4f02ee5be1d5cb97ba162dbe5b7a55d",
+      "version": "aec8e",
+      "deps": [
+        "base",
+        "internal"
+      ],
+      "versionNumber": "1.0.4"
+    },
+    "volta_balance": {
+      "md5": "40ef2df840a57b26a63b0f61b8425946",
+      "version": "842e3",
+      "deps": [
+        "base",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.5"
+    },
+    "qilin_game": {
+      "md5": "080016182514c36ff011ed710f61468c",
+      "version": "a23a0",
+      "deps": [
+        "base",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.7"
+    },
+    "xito": {
+      "md5": "9cc53214fe7bae440947038b1b65d066",
+      "version": "aaf44",
+      "deps": [
+        "base",
+        "base-card",
+        "base-card-game",
+        "base-emotions",
+        "base-tableview",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.7"
+    },
+    "xocdia": {
+      "md5": "baee67b879c938ecf5118d6981f6ce61",
+      "version": "540e2",
+      "deps": [
+        "base",
+        "base-betting-game",
+        "base-emotions",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.8"
+    },
+    "xocdia_livestream": {
+      "md5": "bd0ef56a1aef87b670209ce545c5465d",
+      "version": "2430d",
+      "deps": [
+        "base",
+        "dual",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.4.4"
+    },
+    "xocdiatulinh": {
+      "md5": "387375d59d594b3a8c6d82ec636996db",
+      "version": "177f5",
+      "deps": [
+        "base",
+        "base-emotions",
+        "dual",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.2.6"
+    },
+    "baccarat-livestream": {
+      "md5": "ffdc1f2b68be96494f09d1b1c97c5cf6",
+      "version": "b4be2",
+      "deps": [
+        "base",
+        "dual",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.3.1"
+    },
+    "xoc_dia_tt_livestream": {
+      "md5": "b06ea0db54270f657a5b013bbccc6099",
+      "version": "9698a",
+      "deps": [
+        "base",
+        "dual",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.3.7"
+    },
+    "c5-baucua-livestream": {
+      "md5": "a311d0f07fa5fb0e01bb5c0fd0271915",
+      "version": "b0cf4",
+      "deps": [
+        "base",
+        "internal",
+        "minigame"
+      ],
+      "versionNumber": "1.2.5"
+    },
+    "c5-rongho-livestream": {
+      "md5": "e88b7b387a271e635f5ee3e432d4b045",
+      "version": "ba88d",
+      "deps": [
+        "base",
+        "internal",
+        "minigame"
+      ],
+      "versionNumber": "1.2.5"
+    },
+    "c5_baccaratlivestream": {
+      "md5": "7070d44f979c4e942ba19fe909016f0e",
+      "version": "ee272",
+      "deps": [
+        "base",
+        "internal",
+        "minigame"
+      ],
+      "versionNumber": "1.2.2"
+    },
+    "c5-xocdialivestream": {
+      "md5": "0e240258761102ff6f0aa29b0dda677b",
+      "version": "98875",
+      "deps": [
+        "base",
+        "internal",
+        "minigame"
+      ],
+      "versionNumber": "1.1.7"
+    },
+    "evo_games": {
+      "md5": "d70353e101840523f910a6f6bf300e4a",
+      "version": "8c560",
+      "deps": [
+        "base",
+        "minigame"
+      ],
+      "versionNumber": "1.1.1"
+    },
+    "via_games": {
+      "md5": "91eed18357a8346c4ac61498bbf06b94",
+      "version": "1aa59",
+      "deps": [
+        "base",
+        "minigame"
+      ],
+      "versionNumber": "1.1.0"
+    },
+    "cc30-the-xmas-bag-9780": {
+      "md5": "fb1aa4bc4305787ca03168aedf94b899",
+      "version": "09a8d",
+      "deps": [
+        "base",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.3"
+    },
+    "sexy_games": {
+      "md5": "bac10712371a89c0cd133f1cfa70b273",
+      "version": "ea24c",
+      "deps": [
+        "base",
+        "minigame"
+      ],
+      "versionNumber": "1.0.7"
+    },
+    "vivo_games": {
+      "md5": "a9d05c3ffc0417ad26071e9e9fe4f4bd",
+      "version": "d92cb",
+      "deps": [
+        "base",
+        "minigame"
+      ],
+      "versionNumber": "1.0.6"
+    },
+    "c5-sicbo-livestream": {
+      "md5": "e1b12991ae76827cbbfc855d5a755d56",
+      "version": "57757",
+      "deps": [
+        "base",
+        "internal",
+        "minigame"
+      ],
+      "versionNumber": "1.1.4"
+    },
+    "aviator": {
+      "md5": "3c41e5eec0f615b9e2442e0a29e3a4be",
+      "version": "5b692",
+      "deps": [
+        "base",
+        "internal",
+        "minigame"
+      ],
+      "versionNumber": "1.1.3"
+    },
+    "c5_taixiujackpot": {
+      "md5": "b45739e938abf29047b8a98a855f577f",
+      "version": "cae5f",
+      "deps": [
+        "base",
+        "internal",
+        "minigame"
+      ],
+      "versionNumber": "1.1.8"
+    },
+    "cc30-momotaro-9812": {
+      "md5": "705f79b11013d65d40c361f07e358411",
+      "version": "b2451",
+      "deps": [
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.0"
+    },
+    "sbdaga": {
+      "md5": "c290624175b420bfbd226e82a742b02c",
+      "version": "fc535",
+      "deps": [
+        "base",
+        "internal",
+        "minigame"
+      ],
+      "versionNumber": "1.1.2"
+    },
+    "cc30-frankenstein-9765": {
+      "md5": "0bd7320e7b8ad37c252d0e7441094834",
+      "version": "67fcd",
+      "deps": [],
+      "versionNumber": "1.0.5"
+    },
+    "c5-xocdiajackpot": {
+      "md5": "8c897848d8c4d83a8c2113f2214cd15b",
+      "version": "a91ab",
+      "deps": [
+        "base",
+        "internal",
+        "minigame"
+      ],
+      "versionNumber": "1.1.1"
+    },
+    "cc30-lan-sinhphu-quy-9738": {
+      "md5": "365b5be580fccf2352177043bdafdddc",
+      "version": "3c1ff",
+      "deps": [
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.4"
+    },
+    "c5_baccaratlongbao": {
+      "md5": "75fcd81ffe45399f7f815800bfaf4d1c",
+      "version": "d234a",
+      "deps": [
+        "base",
+        "internal",
+        "minigame"
+      ],
+      "versionNumber": "1.1.3"
+    },
+    "rongho": {
+      "md5": "9f25c06410359cdcd81a45327f3de070",
+      "version": "eb122",
+      "deps": [
+        "base",
+        "internal"
+      ],
+      "versionNumber": "1.4.3"
+    },
+    "ico-game-pack": {
+      "md5": "ec9d33de87e097d7b2d3a823a05de841",
+      "version": "3dc78",
+      "deps": [
+        "base",
+        "lobby",
+        "minigame"
+      ],
+      "versionNumber": "1.8.7"
+    },
+    "ico-game-pack-high-res": {
+      "md5": "ebba670c3c33e410e43e1502c01139fb",
+      "version": "fdc23",
+      "deps": [],
+      "versionNumber": "1.6.5"
+    },
+    "bti_games": {
+      "md5": "d065b54e64ad6f2bfb3ad9808b6420e8",
+      "version": "f5999",
+      "deps": [],
+      "versionNumber": "1.1.0"
+    },
+    "saba_games": {
+      "md5": "e3b1e5b9dcf7abf56fba4ea6a1d06919",
+      "version": "859ed",
+      "deps": [],
+      "versionNumber": "1.0.5"
+    },
+    "c5_sicbowar": {
+      "md5": "19e893123835d5c4857982a9d662e8ce",
+      "version": "a66e7",
+      "deps": [
+        "base",
+        "internal",
+        "minigame"
+      ],
+      "versionNumber": "1.0.8"
+    },
+    "c5-roullet": {
+      "md5": "c635edd191da3f5247cd19e15210e42b",
+      "version": "cffbd",
+      "deps": [
+        "base",
+        "internal",
+        "minigame"
+      ],
+      "versionNumber": "1.1.5"
+    },
+    "cc30-gallop-of-prosperity-9756": {
+      "md5": "b645786a66fbb31b1dea9f1b75378001",
+      "version": "2cfa5",
+      "deps": [
+        "internal"
+      ],
+      "versionNumber": "1.0.3"
+    },
+    "cc30-haunted-pumpkins-9801": {
+      "md5": "30f22b7619762caa22aade5172831679",
+      "version": "c0048",
+      "deps": [
+        "base",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.2"
+    },
+    "baccarat-8-livestream": {
+      "md5": "2faf8366195bcfbf54cd3bd99c093fb6",
+      "version": "f8b2c",
+      "deps": [
+        "base",
+        "dual",
+        "internal",
+        "main",
+        "minigame"
+      ],
+      "versionNumber": "1.0.4"
+    },
+    "cc30-billion-lotto-fortune-9786": {
+      "md5": "2090f3515c77ef6ddf865a79fe3ddab8",
+      "version": "54b37",
+      "deps": [
+        "base",
+        "internal"
+      ],
+      "versionNumber": "1.0.2"
+    },
+    "dream_games": {
+      "md5": "b51a44acc3d2485b61f08e6ae9b36c4a",
+      "version": "39628",
+      "deps": [],
+      "versionNumber": "1.0.6"
+    },
+    "pragmatic_games": {
+      "md5": "2cfe56a435de816ee15fd32ff41b4ffb",
+      "version": "238f0",
+      "deps": [
+        "base",
+        "minigame"
+      ],
+      "versionNumber": "1.0.3"
+    },
+    "sun88_games": {
+      "md5": "3cc34942189de9169f9e0850d9024707",
+      "version": "5d22c",
+      "deps": [],
+      "versionNumber": "1.0.5"
+    },
+    "cc-rise-of-doom-gss00020": {
+      "md5": "de5b26cc97b3fd954c0103f3efa1d2ec",
+      "version": "d4cbe",
+      "deps": [
+        "internal"
+      ],
+      "versionNumber": "1.0.0"
+    }
+  }
+}

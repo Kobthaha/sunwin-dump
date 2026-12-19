@@ -61,6 +61,27 @@ Static mirror of the SUNWIN web client + its public landing site (`sunwin.suppli
 
 Finance/wallet: `fetchBankAccounts`, `fetchUSDTInfo`, `withdraw`, `cashout`, `createTransactionSlip`, `initWithdrawalSlip`, `confirmWithdrawalSlip`, `createTransactionSlipOTP`, `createUSDTTransactionSlip`, `fetchCardHistory`, `fetchTransactionSlipHistory`, `generateQRCode`, `fetchDepositComplains`, `createDepositComplain`, `submitDepositComplain`, `fetchBankLookup`, `fetchActiveCodePay`, `chargeCa`, `fetchInbox`, `fetchBanner`, `getAvatars`, `fetchTopSlotMachine`, `fetchSlotJackpotHistory`, `fetchSlotMachineHistory`, `refreshToken`, `loginAccessToken`, `checkLoginSmartpaySessionV2`, `verifyLoginSmartPayOTP`, `transferSmartPayOTP`, `getOTPCode`, `checkUserTransfer`, `deactivePhone`, `activePhone`, `getIP`, `regdis`, `get-bid`.
 
+## Local server (native login/register + real game relay)
+
+`server.py` serves this mirror and relays the live Sunwin HTTP/WebSocket API
+through the same origin, so the client's **native** login popup, register popup
+and all game bundles talk to the real backend without CORS failures or empty
+domain configs.
+
+```
+python server.py            # http://127.0.0.1:8090/sunwin-dump/
+python server.py 8090       # explicit port
+start_server.bat            # Windows double-click
+```
+
+- Landing page: `http://127.0.0.1:8090/sunwin-dump/`
+- Game page: `http://127.0.0.1:8090/sunwin-dump/game.html?t=<timestamp>`
+- Admin page: `http://127.0.0.1:8090/sunwin-dump/admin.html`
+- Relays: `/__sunwin_proxy?url=<https url>` (HTTP) and `/__sunwin_ws?url=<wss url>` (raw WebSocket tunnel, binary-safe, TLS upstream).
+- `sunwin-proxy.js` only activates on loopback hosts. It rewrites cross-origin XHR/fetch/sendBeacon/EventSource/WebSocket calls to the relay; `staticmt.net` stays local and missing bundle files fall back to `staticmt.net`, missing web files fall back to `web.sunwin.supplies`.
+- Native `LoginPopup` (`loginWebHash`) and `RegisterPopup` (`registerWebHash`) go through the proxy untouched; the old browser-local auth widget is skipped while `__SUNWIN_PROXY_ACTIVE` is set. On GitHub Pages (no server) the proxy script is inert.
+- `live_game_catalog.json` holds the dumped ACS catalog: 49 `creatorGames`, 4 `slotGames`, server/livestream config and the 97-bundle manifest. Re-run `python tools/dump_live_catalog.py` from the workspace root to refresh.
+
 ## Credentials note
 
 The account credentials supplied with the ticket are not required for the source dump; no authenticated session was created. To interact with the logged-in backend, POST `loginWebHash` to the API domain using the client's hash routine (see `base-.../index.70499.js`, `AuthenHandler` / `loginWebHash`).

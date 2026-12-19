@@ -43,6 +43,14 @@
     event.stopPropagation();
     if (event.stopImmediatePropagation) event.stopImmediatePropagation();
 
+    // With the local server running, accounts live on the real Sunwin backend.
+    // Send the visitor to the native register flow in the game instead of
+    // creating a browser-local account.
+    if (window.__SUNWIN_PROXY_ACTIVE) {
+      window.location.href = gameUrl('&register=1');
+      return;
+    }
+
     clearFormErrors(form);
 
     var userInput = form.querySelector('input[name="username"]');

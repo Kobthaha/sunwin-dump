@@ -1,6 +1,7 @@
 (function (global) {
   'use strict';
 
+  if (global.__SUNWIN_PROXY_ACTIVE) return; // local server: native login/register against real backend
   if (global.__sunwinAuthLoaded) return;
   global.__sunwinAuthLoaded = true;
 
