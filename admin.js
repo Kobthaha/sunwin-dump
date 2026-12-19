@@ -47,8 +47,26 @@
     editError: $('edit-error'),
     editCancel: $('edit-cancel'),
     quickAmounts: $('quick-amounts'),
-    toast: $('toast')
+    toast: $('toast'),
+    botEnabled: $('bot-enabled'),
+    botSpeed: $('bot-speed'),
+    botOnlineBase: $('bot-online-base'),
+    botBigWin: $('bot-bigwin'),
+    botReset: $('bot-reset'),
+    botOnlineSave: $('bot-online-save'),
+    botAdd: $('bot-add'),
+    botStatOnline: $('bot-stat-online'),
+    botStatBots: $('bot-stat-bots'),
+    botStatBalance: $('bot-stat-balance'),
+    botStatRounds: $('bot-stat-rounds'),
+    botStatJackpot: $('bot-stat-jackpot'),
+    botUpdated: $('bot-updated'),
+    botList: $('bot-list'),
+    botFeed: $('bot-feed'),
+    botChat: $('bot-chat')
   };
+
+  var Bots = window.SunwinBots || null;
 
   var editingUserId = null;
   var searchTerm = '';
@@ -81,6 +99,7 @@
     if (log.action === 'add_balance') return 'Cộng tiền';
     if (log.action === 'sub_balance') return 'Trừ tiền';
     if (log.action === 'create_user') return 'Tạo tài khoản';
+    if (log.action === 'register_user') return 'Đăng ký mới';
     if (log.action === 'delete_user') return 'Xoá tài khoản';
     if (log.action === 'seed') return 'Khởi tạo';
     if (log.action === 'import') return 'Nhập dữ liệu';
@@ -91,7 +110,7 @@
     if (log.action === 'add_balance') return '+' + Store.formatNumber(log.after - log.before) + ' ₫';
     if (log.action === 'sub_balance') return '-' + Store.formatNumber(log.before - log.after) + ' ₫';
     if (log.action === 'set_balance' || log.action === 'seed') return (log.after == null ? '—' : Store.formatNumber(log.after) + ' ₫');
-    if (log.action === 'create_user') return (log.after == null ? '—' : Store.formatNumber(log.after) + ' ₫');
+    if (log.action === 'create_user' || log.action === 'register_user') return (log.after == null ? '—' : Store.formatNumber(log.after) + ' ₫');
     if (log.action === 'delete_user') return '—';
     return '';
   }
@@ -207,6 +226,54 @@
     els.accountSwitch.innerHTML = html;
   }
 
+  function renderBots() {
+    if (!Bots) return;
+    var state = Bots.getState();
+    var bots = state.bots || [];
+    var totalBalance = bots.reduce(function (sum, bot) { return sum + (Number(bot.balance) || 0); }, 0);
+
+    els.botEnabled.checked = !!state.enabled;
+    els.botSpeed.value = String(state.speed || 1);
+    if (document.activeElement !== els.botOnlineBase) els.botOnlineBase.value = state.onlineBase;
+    els.botStatOnline.textContent = Bots.formatNumber(state.online);
+    els.botStatBots.textContent = Bots.formatNumber(bots.length);
+    els.botStatBalance.textContent = Bots.formatMoney(totalBalance);
+    els.botStatRounds.textContent = Bots.formatNumber(state.stats ? state.stats.rounds : 0);
+    els.botStatJackpot.textContent = Bots.formatMoney(state.jackpot ? state.jackpot.amount : 0);
+    els.botUpdated.textContent = 'Cập nhật: ' + Bots.formatTime(state.updatedAt);
+
+    if (!bots.length) {
+      els.botList.innerHTML = '<p class="muted">Chưa có bot.</p>';
+    } else {
+      els.botList.innerHTML = bots.map(function (bot) {
+        return '<div class="bot-row">' +
+          '<span class="bot-row-name">' + h(bot.name) + '</span>' +
+          '<span class="bot-row-bal">' + Bots.formatMoney(bot.balance) + '</span>' +
+          '<span class="bot-row-meta">' + h(bot.game) + ' · ' + h(bot.status || 'Đang chơi') + '</span>' +
+          '<span class="bot-row-meta" style="text-align:right">' + Bots.formatNumber(bot.wins) + ' thắng / ' + Bots.formatNumber(bot.losses) + ' thua</span>' +
+          '<span class="bot-row-actions">' +
+            '<button type="button" class="btn btn-sm" data-bot-action="adjust" data-id="' + h(bot.id) + '" data-delta="10000000">+10TR</button>' +
+            '<button type="button" class="btn btn-sm btn-out" data-bot-action="adjust" data-id="' + h(bot.id) + '" data-delta="-1000000">-1TR</button>' +
+            '<button type="button" class="btn btn-sm btn-danger" data-bot-action="remove" data-id="' + h(bot.id) + '">Xoá</button>' +
+          '</span>' +
+          '</div>';
+      }).join('');
+    }
+
+    var feed = state.feed || [];
+    els.botFeed.innerHTML = feed.length ? feed.slice(0, 12).map(function (item) {
+      return '<li><span class="feed-time">' + h(Bots.formatTime(item.at)) + '</span>' +
+        '<b>' + h(item.name) + '</b> vừa ' + (item.kind === 'jackpot' ? 'nổ jackpot' : 'thắng') +
+        ' <span class="win-amt' + (item.kind === 'jackpot' ? ' jackpot' : '') + '">' + h(Bots.formatMoney(item.amount)) + '</span>' +
+        ' · ' + h(item.game) + '</li>';
+    }).join('') : '<li class="muted">Chưa có bảng thắng.</li>';
+
+    var chat = state.chat || [];
+    els.botChat.innerHTML = chat.length ? chat.slice(0, 10).map(function (item) {
+      return '<li><span class="feed-time">' + h(Bots.formatTime(item.at)) + '</span><b>' + h(item.name) + ':</b> ' + h(item.text) + '</li>';
+    }).join('') : '<li class="muted">Chưa có chat.</li>';
+  }
+
   function render() {
     var current = Store.getCurrentUser();
     if (!current || current.role !== 'admin') {
@@ -214,6 +281,7 @@
       return;
     }
     renderDashboard(current);
+    renderBots();
   }
 
   function openEdit(userId) {
@@ -423,5 +491,70 @@
   });
 
   Store.subscribe(function () { render(); });
+
+  if (Bots) {
+    els.botEnabled.addEventListener('change', function () {
+      Bots.setEnabled(els.botEnabled.checked);
+      toast(els.botEnabled.checked ? 'Đã bật bot & dữ liệu giả' : 'Đã tắt bot & dữ liệu giả');
+      renderBots();
+    });
+    els.botSpeed.addEventListener('change', function () {
+      Bots.setSpeed(Number(els.botSpeed.value));
+      toast('Tốc độ bot: ' + els.botSpeed.options[els.botSpeed.selectedIndex].text);
+      renderBots();
+    });
+    els.botBigWin.addEventListener('click', function () {
+      var next = Bots.pushWinEvent();
+      var latest = next.feed && next.feed[0];
+      toast(latest ? latest.name + ' vừa thắng ' + Bots.formatMoney(latest.amount) : 'Đã bắn tin thắng lớn');
+      renderBots();
+    });
+    els.botReset.addEventListener('click', function () {
+      if (!window.confirm('Reset toàn bộ đội bot và bảng thắng về mặc định?')) return;
+      Bots.reset();
+      toast('Đã reset đội bot');
+      renderBots();
+    });
+    els.botOnlineSave.addEventListener('click', function () {
+      var value = Number(els.botOnlineBase.value);
+      if (!isFinite(value) || value < 10) {
+        toast('Số người online tối thiểu là 10.', true);
+        return;
+      }
+      Bots.setOnlineBase(value);
+      toast('Đã đặt online cơ bản: ' + Bots.formatNumber(value));
+      renderBots();
+    });
+    els.botAdd.addEventListener('click', function () {
+      var next = Bots.addBot();
+      var newest = next.bots[next.bots.length - 1];
+      toast(newest ? 'Đã thêm bot ' + newest.name : 'Đã thêm bot');
+      renderBots();
+    });
+    els.botList.addEventListener('click', function (event) {
+      var button = event.target.closest('button[data-bot-action]');
+      if (!button) return;
+      var action = button.getAttribute('data-bot-action');
+      var botId = button.getAttribute('data-id');
+      if (action === 'adjust') {
+        var delta = Number(button.getAttribute('data-delta'));
+        var next = Bots.adjustBotBalance(botId, delta);
+        var bot = next.bots.find(function (item) { return item.id === botId; });
+        if (bot) toast(bot.name + ' → ' + Bots.formatMoney(bot.balance));
+      } else if (action === 'remove') {
+        var target = Bots.getState().bots.find(function (item) { return item.id === botId; });
+        if (!target) return;
+        if (!window.confirm('Xoá bot "' + target.name + '"?')) return;
+        Bots.removeBot(botId);
+        toast('Đã xoá bot ' + target.name);
+      }
+      renderBots();
+    });
+    Bots.subscribe(function () {
+      var current = Store.getCurrentUser();
+      if (current && current.role === 'admin') renderBots();
+    });
+  }
+
   render();
 })();

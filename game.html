@@ -883,13 +883,16 @@
 <!-- Import map -->
 <script src="src/import-map.6f179.json" type="systemjs-importmap" charset="utf-8"> </script>
 
+<!-- Local account layer + live bot widget (loaded before the game boot) -->
+<script src="admin-store.js"></script>
+<script src="sunwin-session.js"></script>
+<script src="sunwin-bot-engine.js"></script>
+<script src="sunwin-live.js"></script>
+<script src="sunwin-auth.js"></script>
+
 <script>
     System.import('./index.2bc38.js').catch(function(err) { console.error(err); })
 </script>
-
-<!-- Local admin account layer -->
-<script src="admin-store.js"></script>
-<script src="admin-hud.js"></script>
 
 </body>
 

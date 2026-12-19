@@ -5,6 +5,7 @@
   var EVENT_NAME = 'sunwin-admin-change';
   var MAX_BALANCE = 999999999999;
   var ADMIN_SEED_BALANCE = 500000000;
+  var REGISTER_BONUS = 5000000;
 
   function now() {
     return Date.now();
@@ -259,6 +260,43 @@
     return { ok: true, user: publicUser(user) };
   }
 
+  function registerUser(input) {
+    var data = input || {};
+    var username = normalizeUsername(data.username);
+    if (!/^[a-z0-9_.-]{3,24}$/.test(username)) {
+      return { ok: false, error: 'Tên đăng nhập 3–24 ký tự, chỉ a-z, 0-9, dấu . _ -' };
+    }
+    if (state.users.some(function (user) { return normalizeUsername(user.username) === username; })) {
+      return { ok: false, error: 'Tên đăng nhập đã tồn tại.' };
+    }
+    var password = String(data.password == null ? '' : data.password);
+    if (password.length < 6) return { ok: false, error: 'Mật khẩu tối thiểu 6 ký tự.' };
+    if (password.length > 60) return { ok: false, error: 'Mật khẩu tối đa 60 ký tự.' };
+    var displayName = String(data.displayName || username).trim().slice(0, 40) || username;
+    var t = now();
+    var user = {
+      id: 'u_' + username.slice(0, 12) + '_' + Math.random().toString(36).slice(2, 6),
+      username: username,
+      password: password,
+      role: 'user',
+      displayName: displayName,
+      balance: REGISTER_BONUS,
+      active: true,
+      createdAt: t,
+      updatedAt: t
+    };
+    var next = clone(state);
+    next.users.push(user);
+    addLog(next, 'self', 'register_user', user.username, null, REGISTER_BONUS, 'Đăng ký tài khoản mới');
+    persist(next);
+    return { ok: true, user: publicUser(user) };
+  }
+
+  function isUsernameTaken(username) {
+    var name = normalizeUsername(username);
+    return state.users.some(function (user) { return normalizeUsername(user.username) === name; });
+  }
+
   function deleteUser(userId, options) {
     var actor = actorFor(options);
     var denied = requireAdmin(actor);
@@ -336,6 +374,7 @@
     STORAGE_KEY: STORAGE_KEY,
     EVENT_NAME: EVENT_NAME,
     ADMIN_SEED_BALANCE: ADMIN_SEED_BALANCE,
+    REGISTER_BONUS: REGISTER_BONUS,
     MAX_BALANCE: MAX_BALANCE,
     getState: getState,
     getCurrentUser: function () { return publicUser(currentUser()); },
@@ -347,6 +386,8 @@
     setBalance: setBalance,
     adjustBalance: adjustBalance,
     createUser: createUser,
+    registerUser: registerUser,
+    isUsernameTaken: isUsernameTaken,
     deleteUser: deleteUser,
     getLogs: getLogs,
     resetStore: resetStore,

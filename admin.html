@@ -110,6 +110,61 @@
         </div>
       </section>
 
+      <section class="card bot-card">
+        <div class="card-head">
+          <div>
+            <h2>Bot &amp; dữ liệu giả</h2>
+            <p class="muted">Đội bot tự chơi, bơm bảng thắng, jackpot và số người online để trang chủ và trong game luôn nhộn nhịp.</p>
+          </div>
+          <div class="head-tools">
+            <label class="switch" title="Bật/tắt toàn bộ bot và dữ liệu giả">
+              <input id="bot-enabled" type="checkbox" checked>
+              <span>Bật bot</span>
+            </label>
+            <select id="bot-speed" aria-label="Tốc độ bot">
+              <option value="0.5">Chậm</option>
+              <option value="1">Vừa</option>
+              <option value="2">Nhanh</option>
+              <option value="4">Cực nhanh</option>
+            </select>
+            <button id="bot-bigwin" class="btn btn-gold" type="button">Bắn tin thắng lớn</button>
+            <button id="bot-reset" class="btn btn-danger" type="button">Reset bot</button>
+          </div>
+        </div>
+
+        <div class="bot-stats">
+          <div class="bot-stat"><span>Đang online</span><strong id="bot-stat-online">0</strong></div>
+          <div class="bot-stat"><span>Bot hoạt động</span><strong id="bot-stat-bots">0</strong></div>
+          <div class="bot-stat"><span>Tổng số dư bot</span><strong id="bot-stat-balance">0 ₫</strong></div>
+          <div class="bot-stat"><span>Lượt cược</span><strong id="bot-stat-rounds">0</strong></div>
+          <div class="bot-stat"><span>Jackpot</span><strong id="bot-stat-jackpot">0 ₫</strong></div>
+        </div>
+
+        <div class="bot-toolbar">
+          <label>Online cơ bản
+            <input id="bot-online-base" type="number" min="10" max="999999" step="10" value="1280">
+          </label>
+          <button id="bot-online-save" class="btn btn-sm" type="button">Lưu online</button>
+          <span class="muted" id="bot-updated"></span>
+        </div>
+
+        <div class="bot-columns">
+          <div class="bot-col">
+            <div class="bot-col-head">
+              <h3>Đội bot</h3>
+              <button id="bot-add" class="btn btn-sm btn-gold" type="button">+ Thêm bot</button>
+            </div>
+            <div class="bot-list" id="bot-list"></div>
+          </div>
+          <div class="bot-col">
+            <h3>Bảng thắng gần nhất</h3>
+            <ul class="feed-list" id="bot-feed"></ul>
+            <h3>Chat gần nhất</h3>
+            <ul class="chat-list" id="bot-chat"></ul>
+          </div>
+        </div>
+      </section>
+
       <div class="two-col">
         <section class="card">
           <div class="card-head">
@@ -174,6 +229,7 @@
   <div id="toast" class="toast" hidden></div>
 
   <script src="admin-store.js"></script>
+  <script src="sunwin-bot-engine.js"></script>
   <script src="admin.js"></script>
 </body>
 </html>
